@@ -16,7 +16,7 @@ itemList:
 image: /images/equipement/ceinture%20canicross/image%20couverture%20article%20ceinture%20canicross.webp
 imageAlt: "Comparatif des 4 meilleures ceintures et baudriers canicross 2026"
 focusKeyword: "ceinture canicross"
-metaTitle: "Meilleure ceinture canicross : comparatif 2026"
+metaTitle: "Ceinture et baudrier canicross : comparatif 2026"
 metaDescription: "Quelle est la meilleure ceinture canicross pour votre pratique ? Inlandsis Trekker, I-Dog ONE, Aircross, Trekking Belt 2.0 : 4 modèles comparés par budget et niveau."
 ---
 
