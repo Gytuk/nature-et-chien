@@ -2,7 +2,7 @@
 title: "Première randonnée avec son chien : comment le préparer correctement ?"
 description: "Condition physique, entraînement progressif, équipement de base : tout ce qu'il faut vérifier avant d'emmener son chien en randonnée pour la première fois."
 publishDate: 2026-06-01
-updatedDate: 2026-09-26
+updatedDate: 2026-11-21
 category: avant-de-partir
 tags: [préparation, débutant, condition physique, première randonnée]
 isAffiliate: false
@@ -171,7 +171,7 @@ Ces points semblent évidents mais se retrouvent régulièrement négligés lors
 **Le harnais, pas le collier.** Un chien en laisse au collier supporte des tensions directement sur la trachée et les vertèbres cervicales à chaque mouvement. Sur un sentier avec dénivelé, des racines, des obstacles, ce n'est pas adapté. Un harnais bien ajusté répartit les forces sur le poitrail et le dos.
 
 <div class="inline-cta-list">
-  <a href="/equipement/harnais-randonnee-chien" class="inline-cta-card">
+  <a href="/equipement/harnais-randonnee-chien/" class="inline-cta-card">
     <img src="/images/equipement/chien-harnais.webp" alt="Guide pour choisir un harnais de randonnée adapté à son chien" loading="lazy" width="80" height="80" />
     <div class="inline-cta-text">
       <span class="inline-cta-title">Quel harnais choisir selon la morphologie de votre chien ?</span>
@@ -184,7 +184,7 @@ Ces points semblent évidents mais se retrouvent régulièrement négligés lors
 **L'eau, point le plus sous-estimé.** Un chien en effort peut perdre beaucoup d'eau rapidement, et la déshydratation s'installe sans signe préalable visible. Les besoins de base peuvent facilement doubler ou tripler selon la chaleur, le dénivelé, la durée et le gabarit. Pour tout comprendre sur les quantités à prévoir : [comment bien hydrater son chien en randonnée](/sante-bien-etre/hydratation-chien-randonnee/).
 
 <div class="inline-cta-list">
-  <a href="/equipement/accessoire-eau-chien-randonnee" class="inline-cta-card">
+  <a href="/equipement/accessoire-eau-chien-randonnee/" class="inline-cta-card">
     <img src="/images/equipement/choix-gourde-gamelle-ou-poche.webp" alt="Gourde, gamelle pliable ou poche à eau pour randonner avec son chien" loading="lazy" width="80" height="80" />
     <div class="inline-cta-text">
       <span class="inline-cta-title">Gourde, gamelle ou poche à eau : quel choix pour randonner avec son chien ?</span>
@@ -243,7 +243,7 @@ Ce qui n'est pas nécessaire pour une première sortie : les bottines ([utiles s
 
   <details>
     <summary>Comment habituer mon chien à boire à une gourde de randonnée ?<span class="faq-chevron"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></summary>
-    <div class="faq-answer"><p>Commencez à la maison en lui présentant la gourde avec le gobelet rempli d'eau, dans un contexte calme. Certains chiens refusent d'emblée de boire dans un récipient inhabituel. Entraînez-le avant la randonnée, pas le jour J. Une gamelle pliable légère est parfois plus facile à accepter qu'un gobelet intégré à gourde.</p></div>
+    <div class="faq-answer"><p>Commencez à la maison en lui présentant la <a href="/equipement/comparatif-gourde-chien-randonnee/">gourde pour chien</a> avec le gobelet rempli d'eau, dans un contexte calme. Certains chiens refusent d'emblée de boire dans un récipient inhabituel. Entraînez-le avant la randonnée, pas le jour J. Une gamelle pliable légère est parfois plus facile à accepter qu'un gobelet intégré à gourde.</p></div>
   </details>
 
 </div>

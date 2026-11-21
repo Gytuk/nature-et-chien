@@ -2,6 +2,7 @@
 title: "Randonnée avec un golden retriever"
 description: "Le golden retriever est-il fait pour la randonnée ? Distance adaptée, articulations, chaleur et hydratation : ce qu'il faut savoir avant de partir."
 publishDate: 2026-08-09
+updatedDate: 2026-11-21
 category: avant-de-partir
 tags: [golden retriever, race, distance randonnée, santé chien, chaleur]
 isAffiliate: false
@@ -102,6 +103,15 @@ Son pelage dense masque souvent une prise de poids progressive, difficile à rep
 Ce point mérite attention avant une randonnée : un chien en surpoids fatigue plus vite, récupère moins bien, et sollicite davantage des articulations déjà prédisposées à la dysplasie. Avant d'augmenter la distance ou le dénivelé d'une sortie, il est généralement admis qu'un contrôle du poids reste le meilleur point de départ pour un golden retriever.
 
 Côté hydratation, les besoins ne sont pas spécifiques à la race : ils suivent la règle générale de <span class="stat-highlight">50 à 70 ml</span> d'eau par kilo et par jour, largement revue à la hausse en cas d'effort ou de forte chaleur. Pour un chien de 25 à 34 kg, cela représente une quantité non négligeable à prévoir dans le sac. Notre guide [comment bien hydrater son chien en randonnée ?](/sante-bien-etre/hydratation-chien-randonnee/) détaille les repères pratiques et le matériel adapté.
+
+<a href="/equipement/comparatif-gourde-chien-randonnee/" class="inline-cta-card inline-cta-card--wide">
+  <img src="/images/equipement/gourde/cover.webp" alt="Comparatif des meilleures gourdes pour chien en randonnée" loading="lazy">
+  <div class="inline-cta-text">
+    <div class="inline-cta-title">Meilleure gourde pour chien en randonnée : comparatif</div>
+    <div class="inline-cta-desc">Des modèles légers ou isothermes pour transporter l'eau de votre golden.</div>
+    <span class="inline-cta-btn">Consulter le comparatif →</span>
+  </div>
+</a>
 
 ---
 
