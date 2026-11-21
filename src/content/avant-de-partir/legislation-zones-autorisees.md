@@ -68,7 +68,7 @@ Il n'existe pas de règle nationale unique. L'accès dépend des arrêtés munic
 <div class="not-prose my-8">
   <p class="text-sm italic text-gray-600 font-serif mb-4">Vous souhaitez vous équiper avant de partir en randonnée avec votre chien ? Consultez nos deux guides :</p>
   <div class="inline-cta-list">
-    <a href="/equipement/accessoire-eau-chien-randonnee" class="inline-cta-card inline-cta-card--wide">
+    <a href="/equipement/accessoire-eau-chien-randonnee/" class="inline-cta-card inline-cta-card--wide">
       <img src="/images/equipement/choix-gourde-gamelle-ou-poche.webp" alt="Chien qui boit dans une gamelle pliable lors d'une pause en randonnée" loading="lazy">
       <div class="inline-cta-text">
         <div class="inline-cta-title">Gourde, gamelle pliable ou poche à eau : Quel choix pour randonnée avec son chien ?</div>
@@ -76,7 +76,7 @@ Il n'existe pas de règle nationale unique. L'accès dépend des arrêtés munic
         <span class="inline-cta-btn">Consulter notre guide →</span>
       </div>
     </a>
-    <a href="/equipement/harnais-randonnee-chien" class="inline-cta-card inline-cta-card--wide">
+    <a href="/equipement/harnais-randonnee-chien/" class="inline-cta-card inline-cta-card--wide">
       <img src="/images/equipement/chien-harnais.webp" alt="Chien en randonnée avec harnais, guide de choix" loading="lazy">
       <div class="inline-cta-text">
         <div class="inline-cta-title">Randonnée avec son chien : comment choisir le harnais idéal ?</div>
@@ -120,7 +120,7 @@ Avant chaque sortie, identifiez le type d'espace où vous allez : parc national,
 
 Dans les espaces où la laisse est obligatoire, **une longe de 5 à 10 mètres** reste la solution la plus confortable pour votre chien tout en respectant la loi. Pour éviter les tractions et offrir un bon maintien, **un harnais adapté est préférable au collier**.
 
-<a href="/equipement/meilleur-harnais-randonnee-chien" class="inline-cta-card inline-cta-card--wide">
+<a href="/equipement/meilleur-harnais-randonnee-chien/" class="inline-cta-card inline-cta-card--wide">
   <img src="/images/equipement/harnais-polyvalent/cover.webp" alt="Comparatif des meilleurs harnais polyvalents pour chien en randonnée" loading="lazy">
   <div class="inline-cta-text">
     <div class="inline-cta-title">Meilleur harnais de randonnée pour chien : comparatif 2026</div>

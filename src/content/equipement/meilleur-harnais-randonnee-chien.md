@@ -107,7 +107,7 @@ Le harnais de randonnée pour chien est l'équipement qui fait la différence su
 **Ces comparatifs pourraient aussi vous intéresser :**
 
 <div class="cta-grid">
-  <a href="/equipement/meilleur-harnais-randonnee-grand-chien#tableau-comparatif" class="cta-card cta-card-preview">
+  <a href="/equipement/meilleur-harnais-randonnee-grand-chien/#tableau-comparatif" class="cta-card cta-card-preview">
     <div class="cta-img-preview">
       <img src="/images/equipement/harnais-grand-chien/cover.webp" alt="Comparatif harnais grands chiens" loading="lazy">
     </div>
@@ -116,7 +116,7 @@ Le harnais de randonnée pour chien est l'équipement qui fait la différence su
       <span>Consulter notre comparatif →</span>
     </div>
   </a>
-  <a href="/equipement/meilleur-harnais-randonnee-petit-chien#tableau-comparatif" class="cta-card cta-card-preview">
+  <a href="/equipement/meilleur-harnais-randonnee-petit-chien/#tableau-comparatif" class="cta-card cta-card-preview">
     <div class="cta-img-preview">
       <img src="/images/equipement/harnais-petit-chien/cover.webp" alt="Comparatif harnais petits chiens" loading="lazy">
     </div>
@@ -125,7 +125,7 @@ Le harnais de randonnée pour chien est l'équipement qui fait la différence su
       <span>Consulter notre comparatif →</span>
     </div>
   </a>
-  <a href="/equipement/meilleur-harnais-randonnee-chien-trail-canicross#tableau-comparatif" class="cta-card cta-card-preview">
+  <a href="/equipement/meilleur-harnais-randonnee-chien-trail-canicross/#tableau-comparatif" class="cta-card cta-card-preview">
     <div class="cta-img-preview">
       <img src="/images/equipement/canicross/cover.webp" alt="Comparatif harnais trail canicross" loading="lazy">
     </div>
@@ -341,7 +341,7 @@ Le harnais de randonnée pour chien est l'équipement qui fait la différence su
 
   <details>
     <summary>Ces harnais conviennent-ils pour les chiens qui tirent fort ?<span class="faq-chevron"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></summary>
-    <div class="faq-answer"><p>Les quatre modèles ont une attache frontale (poitrail) qui redirige le chien vers le propriétaire plutôt que de lui permettre de peser dans la traction. C'est efficace pour les tireurs modérés. Pour un chien qui tire en effort soutenu dans le cadre du canicross ou du trail, consultez notre <a href="/equipement/meilleur-harnais-randonnee-chien-trail-canicross">comparatif harnais trail et canicross</a>.</p></div>
+    <div class="faq-answer"><p>Les quatre modèles ont une attache frontale (poitrail) qui redirige le chien vers le propriétaire plutôt que de lui permettre de peser dans la traction. C'est efficace pour les tireurs modérés. Pour un chien qui tire en effort soutenu dans le cadre du canicross ou du trail, consultez notre <a href="/equipement/meilleur-harnais-randonnee-chien-trail-canicross/">comparatif harnais trail et canicross</a>.</p></div>
   </details>
 
   <details>

@@ -41,9 +41,9 @@ const {
 } = Astro.props;
 
 const categoryMeta: Record<string, { label: string; href: string }> = {
-  "avant-de-partir": { label: "Avant de partir",   href: "/avant-de-partir" },
-  "sante":           { label: "Santé & bien-être", href: "/sante-bien-etre" },
-  "equipement":      { label: "Équipement",        href: "/equipement" },
+  "avant-de-partir": { label: "Avant de partir",   href: "/avant-de-partir/" },
+  "sante":           { label: "Santé & bien-être", href: "/sante-bien-etre/" },
+  "equipement":      { label: "Équipement",        href: "/equipement/" },
 };
 
 const { label: catLabel, href: catHref } = categoryMeta[category];

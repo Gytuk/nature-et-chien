@@ -45,7 +45,7 @@ Par temps chaud, un chien pris dans l'effort ne réduit pas spontanément son ac
 
 En pratique, dès que la température dépasse **25 °C**, raccourcissez les intervalles entre les pauses et augmentez les volumes proposés, sans attendre que le chien en donne l'initiative. Certains profils atteignent ce seuil bien plus vite : **brachycéphales, races nordiques à double pelage, chiens seniors ou en surpoids** disposent d'une marge de régulation thermique plus étroite. Si le sujet vous intéresse, consultez notre article sur les seuils de température et les races les plus vulnérables à la chaleur.
 
-↳ <a href="/sante-bien-etre/randonner-chien-chaleur-ete" style="color: var(--color-forest); text-decoration: underline;">Randonner avec son chien en été : à partir de quelle température c'est dangereux ?</a>
+↳ <a href="/sante-bien-etre/randonner-chien-chaleur-ete/" style="color: var(--color-forest); text-decoration: underline;">Randonner avec son chien en été : à partir de quelle température c'est dangereux ?</a>
 
 ## À quelle fréquence proposer à boire ?
 
@@ -88,7 +88,7 @@ Pour transporter et servir l'eau efficacement en randonnée, plusieurs solutions
 
 <div class="inline-cta-list">
   <p class="inline-cta-intro">Pour vous aider à choisir l'accessoire selon votre profil consultez notre guide :</p>
-  <a href="/equipement/accessoire-eau-chien-randonnee" class="inline-cta-card">
+  <a href="/equipement/accessoire-eau-chien-randonnee/" class="inline-cta-card">
     <img src="/images/equipement/choix-gourde-gamelle-ou-poche.webp" alt="Gourde, gamelle pliable ou poche à eau pour randonner avec son chien" loading="lazy" width="80" height="80" />
     <div class="inline-cta-text">
       <span class="inline-cta-title">Gourde, gamelle pliable ou poche à eau : quel choix pour randonner avec son chien ?</span>

@@ -90,7 +90,7 @@ Un chausson pour chien adapté à la neige protège les coussinets du sel, de la
 **Ces comparatifs pourraient aussi vous intéresser :**
 
 <div class="cta-grid">
-  <a href="/equipement/meilleur-manteau-pour-chien" class="cta-card cta-card-preview">
+  <a href="/equipement/meilleur-manteau-pour-chien/" class="cta-card cta-card-preview">
     <div class="cta-img-preview">
       <img src="/images/equipement/manteau%20pour%20chien/cover.png" alt="Comparatif manteaux pour chien" loading="lazy">
     </div>
@@ -99,7 +99,7 @@ Un chausson pour chien adapté à la neige protège les coussinets du sel, de la
       <span>Consulter notre comparatif →</span>
     </div>
   </a>
-  <a href="/equipement/meilleur-harnais-randonnee-chien" class="cta-card cta-card-preview">
+  <a href="/equipement/meilleur-harnais-randonnee-chien/" class="cta-card cta-card-preview">
     <div class="cta-img-preview">
       <img src="/images/equipement/harnais-polyvalent/cover.webp" alt="Comparatif harnais polyvalents" loading="lazy">
     </div>

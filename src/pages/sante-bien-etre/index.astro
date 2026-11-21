@@ -42,7 +42,7 @@ const articles = (await getCollection("sante")).sort(
             <ArticleCard
               title={article.data.title}
               description={article.data.description}
-              href={`/sante-bien-etre/${article.id}`}
+              href={`/sante-bien-etre/${article.id}/`}
               category={article.data.category}
               isAffiliate={article.data.isAffiliate}
               featured={article.data.featured}

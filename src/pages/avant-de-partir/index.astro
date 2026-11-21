@@ -43,7 +43,7 @@ const articles = (await getCollection("avant-de-partir")).sort(
             <ArticleCard
               title={article.data.title}
               description={article.data.description}
-              href={`/avant-de-partir/${article.id}`}
+              href={`/avant-de-partir/${article.id}/`}
               category={article.data.category}
               isAffiliate={article.data.isAffiliate}
               featured={article.data.featured}

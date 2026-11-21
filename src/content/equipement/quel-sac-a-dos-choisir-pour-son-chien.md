@@ -58,7 +58,7 @@ Le harnais intégré doit répartir la charge sur le poitrail et les épaules, j
 
 Notre comparatif des sacs à dos de randonnée pour chien évalue des modèles réels sur l'ensemble de ces critères, avec leurs limites documentées selon les profils.
 
-<a href="/equipement/meilleur-sac-a-dos-chien-randonnee" class="inline-cta-card inline-cta-card--wide">
+<a href="/equipement/meilleur-sac-a-dos-chien-randonnee/" class="inline-cta-card inline-cta-card--wide">
   <img src="/images/equipement/sac-a-dos-chien-randonnee/cover.png" alt="Comparatif sacs à dos pour chien de randonnée" loading="lazy">
   <div class="inline-cta-text">
     <div class="inline-cta-title">Meilleur sac à dos pour chien de randonnée</div>

@@ -88,7 +88,7 @@ Le sac à dos pour chien de randonnée permet à votre compagnon de porter lui-m
 **Ces comparatifs pourraient aussi vous intéresser :**
 
 <div class="cta-grid">
-  <a href="/equipement/meilleur-harnais-randonnee-chien" class="cta-card cta-card-preview">
+  <a href="/equipement/meilleur-harnais-randonnee-chien/" class="cta-card cta-card-preview">
     <div class="cta-img-preview">
       <img src="/images/equipement/harnais-polyvalent/cover.webp" alt="Comparatif harnais polyvalents" loading="lazy">
     </div>
@@ -97,7 +97,7 @@ Le sac à dos pour chien de randonnée permet à votre compagnon de porter lui-m
       <span>Consulter notre comparatif →</span>
     </div>
   </a>
-  <a href="/equipement/comparatif-poche-eau-randonnee-chien" class="cta-card cta-card-preview">
+  <a href="/equipement/comparatif-poche-eau-randonnee-chien/" class="cta-card cta-card-preview">
     <div class="cta-img-preview">
       <img src="/images/equipement/poche-a-eau/cover.webp" alt="Comparatif poches à eau pour chien" loading="lazy">
     </div>

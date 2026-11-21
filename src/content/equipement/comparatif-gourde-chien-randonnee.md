@@ -93,7 +93,7 @@ Ce comparatif couvre les meilleurs modèles du marché : **plastique léger pour
 **Ces comparatifs pourraient aussi vous intéresser :**
 
 <div class="cta-grid">
-  <a href="/equipement/comparatif-gamelle-pliable-chien-randonnee#tableau-comparatif" class="cta-card cta-card-preview">
+  <a href="/equipement/comparatif-gamelle-pliable-chien-randonnee/#tableau-comparatif" class="cta-card cta-card-preview">
     <div class="cta-img-preview">
       <img src="/images/equipement/gamelle-pliable/cover.webp" alt="Comparatif gamelles pliables chien randonnée" loading="lazy">
     </div>
@@ -102,7 +102,7 @@ Ce comparatif couvre les meilleurs modèles du marché : **plastique léger pour
       <span>Consulter notre comparatif →</span>
     </div>
   </a>
-  <a href="/equipement/comparatif-poche-eau-randonnee-chien#tableau-comparatif" class="cta-card cta-card-preview">
+  <a href="/equipement/comparatif-poche-eau-randonnee-chien/#tableau-comparatif" class="cta-card cta-card-preview">
     <div class="cta-img-preview">
       <img src="/images/equipement/poche-a-eau/cover.webp" alt="Comparatif poches à eau chien randonnée" loading="lazy">
     </div>
@@ -282,7 +282,7 @@ Rincer à l'eau claire après chaque sortie. Les corps inox passent au lave-vais
 
   <details>
     <summary>Comment choisir la bonne contenance selon la taille de son chien ?<span class="faq-chevron"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></summary>
-    <div class="faq-answer"><p>Les besoins varient fortement selon le gabarit, la température et la durée de sortie. Retrouvez les repères détaillés dans notre guide : <a href="/equipement/accessoire-eau-chien-randonnee">Gourde, gamelle ou poche à eau : comment hydrater son chien en randonnée ?</a></p></div>
+    <div class="faq-answer"><p>Les besoins varient fortement selon le gabarit, la température et la durée de sortie. Retrouvez les repères détaillés dans notre guide : <a href="/equipement/accessoire-eau-chien-randonnee/">Gourde, gamelle ou poche à eau : comment hydrater son chien en randonnée ?</a></p></div>
   </details>
 
   <details>

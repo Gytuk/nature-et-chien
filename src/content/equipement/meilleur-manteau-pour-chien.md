@@ -111,7 +111,7 @@ Un manteau pour chien se juge sur trois points : la protection contre le froid, 
 **Ces comparatifs pourraient aussi vous intéresser :**
 
 <div class="cta-grid">
-  <a href="/equipement/meilleur-harnais-randonnee-chien" class="cta-card cta-card-preview">
+  <a href="/equipement/meilleur-harnais-randonnee-chien/" class="cta-card cta-card-preview">
     <div class="cta-img-preview">
       <img src="/images/equipement/harnais-polyvalent/cover.webp" alt="Comparatif harnais polyvalents" loading="lazy">
     </div>
@@ -120,7 +120,7 @@ Un manteau pour chien se juge sur trois points : la protection contre le froid, 
       <span>Consulter notre comparatif →</span>
     </div>
   </a>
-  <a href="/equipement/meilleur-harnais-randonnee-grand-chien" class="cta-card cta-card-preview">
+  <a href="/equipement/meilleur-harnais-randonnee-grand-chien/" class="cta-card cta-card-preview">
     <div class="cta-img-preview">
       <img src="/images/equipement/harnais-grand-chien/cover.webp" alt="Comparatif harnais pour grand chien" loading="lazy">
     </div>

@@ -112,7 +112,7 @@ La gamelle pliable règle un problème simple : faire boire son chien sur le sen
 **Ces comparatifs pourraient aussi vous intéresser :**
 
 <div class="cta-grid">
-  <a href="/equipement/comparatif-gourde-chien-randonnee#tableau-comparatif" class="cta-card cta-card-preview">
+  <a href="/equipement/comparatif-gourde-chien-randonnee/#tableau-comparatif" class="cta-card cta-card-preview">
     <div class="cta-img-preview">
       <img src="/images/equipement/gourde/cover.webp" alt="Comparatif gourdes chien randonnée" loading="lazy">
     </div>
@@ -121,7 +121,7 @@ La gamelle pliable règle un problème simple : faire boire son chien sur le sen
       <span>Consulter notre comparatif →</span>
     </div>
   </a>
-  <a href="/equipement/comparatif-poche-eau-randonnee-chien#tableau-comparatif" class="cta-card cta-card-preview">
+  <a href="/equipement/comparatif-poche-eau-randonnee-chien/#tableau-comparatif" class="cta-card cta-card-preview">
     <div class="cta-img-preview">
       <img src="/images/equipement/poche-a-eau/cover.webp" alt="Comparatif poches à eau chien randonnée" loading="lazy">
     </div>
@@ -317,7 +317,7 @@ La gamelle pliable n'embarque pas d'eau elle-même, elle a besoin d'une source. 
 
 
 <div class="inline-cta-list">
-  <a href="/equipement/comparatif-poche-eau-randonnee-chien" class="inline-cta-card">
+  <a href="/equipement/comparatif-poche-eau-randonnee-chien/" class="inline-cta-card">
     <img src="/images/equipement/poche-a-eau/cover.webp" alt="Comparatif poches à eau chien randonnée" loading="lazy" width="80" height="80" />
     <div class="inline-cta-text">
       <span class="inline-cta-title">Meilleure poche à eau randonnée chien : notre comparatif</span>

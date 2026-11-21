@@ -36,19 +36,19 @@ Trois critères guident le choix : **la durée de la sortie, la température**, 
       <td><strong>Gourde avec abreuvoir</strong></td>
       <td>Sorties courtes, usage seul</td>
       <td>Tout-en-un, rapide à sortir. Volume limité (500–750 ml max)</td>
-      <td class="profil-cta-cell"><a href="/equipement/comparatif-gourde-chien-randonnee#tableau-comparatif" class="profil-cta-card"><img src="/images/equipement/gourde/cover.webp" alt="Comparatif gourdes chien randonnée" loading="lazy" /><span class="profil-cta-label">Voir le comparatif</span><span class="profil-cta-arrow">→</span></a></td>
+      <td class="profil-cta-cell"><a href="/equipement/comparatif-gourde-chien-randonnee/#tableau-comparatif" class="profil-cta-card"><img src="/images/equipement/gourde/cover.webp" alt="Comparatif gourdes chien randonnée" loading="lazy" /><span class="profil-cta-label">Voir le comparatif</span><span class="profil-cta-arrow">→</span></a></td>
     </tr>
     <tr>
       <td><strong>Gamelle pliable</strong></td>
       <td>Polyvalence, légèreté</td>
       <td>Ultra-légère, s'adapte à toute source. Nécessite une bouteille séparée</td>
-      <td class="profil-cta-cell"><a href="/equipement/comparatif-gamelle-pliable-chien-randonnee#tableau-comparatif" class="profil-cta-card"><img src="/images/equipement/gamelle-pliable/cover.webp" alt="Comparatif gamelles pliables chien randonnée" loading="lazy" /><span class="profil-cta-label">Voir le comparatif</span><span class="profil-cta-arrow">→</span></a></td>
+      <td class="profil-cta-cell"><a href="/equipement/comparatif-gamelle-pliable-chien-randonnee/#tableau-comparatif" class="profil-cta-card"><img src="/images/equipement/gamelle-pliable/cover.webp" alt="Comparatif gamelles pliables chien randonnée" loading="lazy" /><span class="profil-cta-label">Voir le comparatif</span><span class="profil-cta-arrow">→</span></a></td>
     </tr>
     <tr>
       <td><strong>Poche à eau</strong></td>
       <td>Longues journées, été</td>
       <td>Grand volume, poids bien réparti. Entretien plus strict</td>
-      <td class="profil-cta-cell"><a href="/equipement/comparatif-poche-eau-randonnee-chien#tableau-comparatif" class="profil-cta-card"><img src="/images/equipement/poche-a-eau/cover.webp" alt="Comparatif poches à eau chien randonnée" loading="lazy" /><span class="profil-cta-label">Voir le comparatif</span><span class="profil-cta-arrow">→</span></a></td>
+      <td class="profil-cta-cell"><a href="/equipement/comparatif-poche-eau-randonnee-chien/#tableau-comparatif" class="profil-cta-card"><img src="/images/equipement/poche-a-eau/cover.webp" alt="Comparatif poches à eau chien randonnée" loading="lazy" /><span class="profil-cta-label">Voir le comparatif</span><span class="profil-cta-arrow">→</span></a></td>
     </tr>
   </tbody>
 </table>
@@ -91,7 +91,7 @@ C'est **la solution la plus rapide à utiliser** lors des pauses, adaptée aux c
 **Inox ou plastique ?** Les modèles en inox double paroi gardent l'eau fraîche plus longtemps, avantage réel par forte chaleur. Les modèles plastique sont plus légers et moins chers.
 
 <div class="inline-cta-list">
-  <a href="/equipement/comparatif-gourde-chien-randonnee" class="inline-cta-card">
+  <a href="/equipement/comparatif-gourde-chien-randonnee/" class="inline-cta-card">
     <img src="/images/equipement/gourde/cover.webp" alt="Comparatif gourdes chien randonnée" loading="lazy" width="72" height="72" />
     <div class="inline-cta-text">
       <span class="inline-cta-label">Comparatif</span>
@@ -115,7 +115,7 @@ Son avantage : elle s'adapte à **n'importe quelle source d'eau** : votre boutei
 **Son point faible :** elle ne transporte rien. Si vous n'avez plus d'eau dans votre sac, la gamelle ne sert à rien.
 
 <div class="inline-cta-list">
-  <a href="/equipement/comparatif-gamelle-pliable-chien-randonnee" class="inline-cta-card">
+  <a href="/equipement/comparatif-gamelle-pliable-chien-randonnee/" class="inline-cta-card">
     <img src="/images/equipement/gamelle-pliable/cover.webp" alt="Comparatif gamelles pliables chien randonnée" loading="lazy" width="72" height="72" />
     <div class="inline-cta-text">
       <span class="inline-cta-label">Comparatif</span>
@@ -140,7 +140,7 @@ Pour faire boire le chien, il suffit de remplir la gamelle depuis le tuyau ou d'
 **Ses contraintes :** l'entretien est plus exigeant. **Le tuyau et le bouchon doivent être rincés et séchés après chaque usage** pour éviter les dépôts. Certains modèles se retournent pour faciliter le séchage, ce qui est un critère de choix utile.
 
 <div class="inline-cta-list">
-  <a href="/equipement/comparatif-poche-eau-randonnee-chien" class="inline-cta-card">
+  <a href="/equipement/comparatif-poche-eau-randonnee-chien/" class="inline-cta-card">
     <img src="/images/equipement/poche-a-eau/cover.webp" alt="Comparatif poches à eau chien randonnée" loading="lazy" width="72" height="72" />
     <div class="inline-cta-text">
       <span class="inline-cta-label">Comparatif</span>

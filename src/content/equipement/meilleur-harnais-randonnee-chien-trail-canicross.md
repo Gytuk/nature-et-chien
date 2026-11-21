@@ -107,7 +107,7 @@ Un harnais canicross n'est pas un harnais de randonnée classique. Il est conçu
 **Ces comparatifs pourraient aussi vous intéresser :**
 
 <div class="cta-grid">
-  <a href="/equipement/meilleur-harnais-randonnee-chien#tableau-comparatif" class="cta-card cta-card-preview">
+  <a href="/equipement/meilleur-harnais-randonnee-chien/#tableau-comparatif" class="cta-card cta-card-preview">
     <div class="cta-img-preview">
       <img src="/images/equipement/harnais-polyvalent/cover.webp" alt="Comparatif harnais polyvalents" loading="lazy">
     </div>
@@ -116,7 +116,7 @@ Un harnais canicross n'est pas un harnais de randonnée classique. Il est conçu
       <span>Consulter notre comparatif →</span>
     </div>
   </a>
-  <a href="/equipement/meilleur-harnais-randonnee-grand-chien#tableau-comparatif" class="cta-card cta-card-preview">
+  <a href="/equipement/meilleur-harnais-randonnee-grand-chien/#tableau-comparatif" class="cta-card cta-card-preview">
     <div class="cta-img-preview">
       <img src="/images/equipement/harnais-grand-chien/cover.webp" alt="Comparatif harnais grands chiens" loading="lazy">
     </div>
@@ -125,7 +125,7 @@ Un harnais canicross n'est pas un harnais de randonnée classique. Il est conçu
       <span>Consulter notre comparatif →</span>
     </div>
   </a>
-  <a href="/equipement/meilleur-harnais-randonnee-petit-chien#tableau-comparatif" class="cta-card cta-card-preview">
+  <a href="/equipement/meilleur-harnais-randonnee-petit-chien/#tableau-comparatif" class="cta-card cta-card-preview">
     <div class="cta-img-preview">
       <img src="/images/equipement/harnais-petit-chien/cover.webp" alt="Comparatif harnais petits chiens" loading="lazy">
     </div>

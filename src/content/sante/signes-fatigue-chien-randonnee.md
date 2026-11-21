@@ -161,7 +161,7 @@ Le manque d'eau aggrave tout : un chien déshydraté régule sa température moi
 <div class="cta-eau-block">
   <p class="cta-eau-label">Comparez les meilleurs accessoires pour emporter l'eau de votre chien :</p>
   <div class="cta-comparatifs-grid">
-    <a href="/equipement/comparatif-gourde-chien-randonnee" class="cta-comparatif-card">
+    <a href="/equipement/comparatif-gourde-chien-randonnee/" class="cta-comparatif-card">
       <img src="/images/equipement/gourde/cover.webp" alt="Comparatif des meilleures gourdes pour chien en randonnée" loading="lazy" />
       <div class="cta-comparatif-body">
         <span class="cta-comparatif-title">Meilleures gourdes pour chien</span>
@@ -169,7 +169,7 @@ Le manque d'eau aggrave tout : un chien déshydraté régule sa température moi
         <span class="cta-comparatif-link">Voir le comparatif →</span>
       </div>
     </a>
-    <a href="/equipement/comparatif-gamelle-pliable-chien-randonnee" class="cta-comparatif-card">
+    <a href="/equipement/comparatif-gamelle-pliable-chien-randonnee/" class="cta-comparatif-card">
       <img src="/images/equipement/gamelle-pliable/cover.webp" alt="Comparatif des gamelles pliables pour chien en randonnée" loading="lazy" />
       <div class="cta-comparatif-body">
         <span class="cta-comparatif-title">Meilleures gamelles pliables</span>

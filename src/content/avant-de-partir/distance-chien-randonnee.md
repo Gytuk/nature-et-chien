@@ -57,7 +57,7 @@ Les conditions extérieures changent tout. Le terrain (plat, caillouteux, montag
 
 En été, **la chaleur impose de revoir ses ambitions à la baisse**, quel que soit le gabarit du chien. Contrairement à l'humain, le chien ne transpire pas : il dissipe sa chaleur uniquement par le halètement, un mécanisme qui devient rapidement insuffisant au-delà de 28-30 °C. À partir de ces températures, les distances raisonnables sont réduites de moitié, même pour les chiens les plus endurants.
 
-↳ <a href="/sante-bien-etre/randonner-chien-chaleur-ete" style="color: var(--color-forest); text-decoration: underline;">Randonner avec son chien en été : à partir de quelle température c'est dangereux ?</a>
+↳ <a href="/sante-bien-etre/randonner-chien-chaleur-ete/" style="color: var(--color-forest); text-decoration: underline;">Randonner avec son chien en été : à partir de quelle température c'est dangereux ?</a>
 
 ### L'hydratation
 
@@ -104,7 +104,7 @@ En pratique :
 Pour l'équipement, consultez nos deux guides :
 
 <div class="inline-cta-list">
-  <a href="/equipement/accessoire-eau-chien-randonnee" class="inline-cta-card inline-cta-card--wide">
+  <a href="/equipement/accessoire-eau-chien-randonnee/" class="inline-cta-card inline-cta-card--wide">
     <img src="/images/equipement/choix-gourde-gamelle-ou-poche.webp" alt="Gourde, gamelle pliable ou poche à eau pour randonner avec son chien" loading="lazy">
     <div class="inline-cta-text">
       <div class="inline-cta-title">Gourde, gamelle pliable ou poche à eau : quel choix pour randonner avec son chien ?</div>
@@ -112,7 +112,7 @@ Pour l'équipement, consultez nos deux guides :
       <span class="inline-cta-btn">Consulter notre guide →</span>
     </div>
   </a>
-  <a href="/equipement/harnais-randonnee-chien" class="inline-cta-card inline-cta-card--wide">
+  <a href="/equipement/harnais-randonnee-chien/" class="inline-cta-card inline-cta-card--wide">
     <img src="/images/equipement/chien-harnais.webp" alt="Harnais de randonnée pour chien : comment choisir" loading="lazy">
     <div class="inline-cta-text">
       <div class="inline-cta-title">Harnais de randonnée pour chien : comment choisir le bon type ?</div>

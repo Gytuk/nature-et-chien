@@ -88,7 +88,7 @@ Choisir le bon harnais de randonnée pour un grand chien n'est pas anodin : un d
 **Ces comparatifs pourraient aussi vous intéresser :**
 
 <div class="cta-grid">
-  <a href="/equipement/meilleur-harnais-randonnee-chien#tableau-comparatif" class="cta-card cta-card-preview">
+  <a href="/equipement/meilleur-harnais-randonnee-chien/#tableau-comparatif" class="cta-card cta-card-preview">
     <div class="cta-img-preview">
       <img src="/images/equipement/harnais-polyvalent/cover.webp" alt="Comparatif harnais polyvalents" loading="lazy">
     </div>
@@ -97,7 +97,7 @@ Choisir le bon harnais de randonnée pour un grand chien n'est pas anodin : un d
       <span>Consulter notre comparatif →</span>
     </div>
   </a>
-  <a href="/equipement/meilleur-harnais-randonnee-petit-chien#tableau-comparatif" class="cta-card cta-card-preview">
+  <a href="/equipement/meilleur-harnais-randonnee-petit-chien/#tableau-comparatif" class="cta-card cta-card-preview">
     <div class="cta-img-preview">
       <img src="/images/equipement/harnais-petit-chien/cover.webp" alt="Comparatif harnais petits chiens" loading="lazy">
     </div>
@@ -106,7 +106,7 @@ Choisir le bon harnais de randonnée pour un grand chien n'est pas anodin : un d
       <span>Consulter notre comparatif →</span>
     </div>
   </a>
-  <a href="/equipement/meilleur-harnais-randonnee-chien-trail-canicross#tableau-comparatif" class="cta-card cta-card-preview">
+  <a href="/equipement/meilleur-harnais-randonnee-chien-trail-canicross/#tableau-comparatif" class="cta-card cta-card-preview">
     <div class="cta-img-preview">
       <img src="/images/equipement/canicross/cover.webp" alt="Comparatif harnais trail canicross" loading="lazy">
     </div>

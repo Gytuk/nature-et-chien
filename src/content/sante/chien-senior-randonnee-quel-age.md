@@ -141,7 +141,7 @@ Il y a **quatre leviers à actionner** : la distance, le rythme, le terrain et l
   <div class="nc-photo-split__body">
     <h3>Distance et dénivelé</h3>
     <p>La règle principale est de réduire progressivement la distance et surtout le <strong>dénivelé</strong>. Les descentes prononcées exercent une pression considérable sur <strong>les articulations de l'avant-train et de la colonne</strong>, souvent plus contraignantes que la distance totale.</p>
-    <p>Un chien qui faisait 15&nbsp;km à 5&nbsp;ans peut encore en faire 8 à 9&nbsp;ans si son état articulaire est bon. Il n'existe pas de valeur universelle : <strong>le seul vrai indicateur reste son comportement pendant et après la sortie</strong>, pas le chiffre sur la carte. Voir aussi : <a href="/avant-de-partir/distance-chien-randonnee">distances adaptées selon le gabarit</a>.</p>
+    <p>Un chien qui faisait 15&nbsp;km à 5&nbsp;ans peut encore en faire 8 à 9&nbsp;ans si son état articulaire est bon. Il n'existe pas de valeur universelle : <strong>le seul vrai indicateur reste son comportement pendant et après la sortie</strong>, pas le chiffre sur la carte. Voir aussi : <a href="/avant-de-partir/distance-chien-randonnee/">distances adaptées selon le gabarit</a>.</p>
     <h3>Rythme et pauses</h3>
     <p>Marcher moins vite réduit l'effort cardiovasculaire et laisse le temps aux articulations de s'adapter au terrain. Les pauses doivent être <strong>courtes mais fréquentes</strong> : <strong>5 à 10&nbsp;minutes</strong>, de l'eau, puis observer comment le chien repart. Un chien qui repart avec le même entrain qu'au départ est en bonne forme.</p>
   </div>
@@ -159,7 +159,7 @@ Les **descentes raides** sont particulièrement contraignantes pour un chien âg
 
 <div class="inline-cta-list">
   <p class="inline-cta-intro">Pour gérer l'eau sur le sentier :</p>
-  <a href="/equipement/accessoire-eau-chien-randonnee" class="inline-cta-card">
+  <a href="/equipement/accessoire-eau-chien-randonnee/" class="inline-cta-card">
     <img src="/images/equipement/choix-gourde-gamelle-ou-poche.webp" alt="Gourde, gamelle pliable ou poche à eau pour randonner avec son chien" loading="lazy" width="80" height="80" />
     <div class="inline-cta-text">
       <span class="inline-cta-title">Gourde, gamelle ou poche à eau : quel choix pour randonner avec son chien ?</span>

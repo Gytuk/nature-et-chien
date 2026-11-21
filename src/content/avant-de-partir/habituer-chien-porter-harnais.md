@@ -309,7 +309,7 @@ Un point important : un chien qui cesse brusquement de résister après une mise
 
 **Consoler excessivement.** Rassurer le chien avec beaucoup d'attention quand il manifeste sa peur peut renforcer l'état émotionnel associé au harnais. Une attitude neutre, des récompenses courtes et calmes, et le retrait de l'équipement si le seuil est atteint sont préférables à une réaction émotionnelle marquée.
 
-Pour en savoir plus sur pourquoi le harnais est préférable au collier pour les randonnées : [Peut-on randonner avec son chien avec la laisse au cou ?](/sante-bien-etre/randonner-chien-laisse-collier-dangereux/)
+Pour en savoir plus sur pourquoi le harnais est préférable au collier pour les randonnées : [Peut-on randonner avec son chien avec la laisse au cou ?](/sante-bien-etre/collier-chien-randonnee-dangereux/)
 
 ---
 

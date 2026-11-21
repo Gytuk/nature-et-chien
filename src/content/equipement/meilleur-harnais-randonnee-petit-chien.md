@@ -107,7 +107,7 @@ Trouver le bon harnais de randonnée pour un petit chien demande plus d'attentio
 **Ces comparatifs pourraient aussi vous intéresser :**
 
 <div class="cta-grid">
-  <a href="/equipement/meilleur-harnais-randonnee-chien#tableau-comparatif" class="cta-card cta-card-preview">
+  <a href="/equipement/meilleur-harnais-randonnee-chien/#tableau-comparatif" class="cta-card cta-card-preview">
     <div class="cta-img-preview">
       <img src="/images/equipement/harnais-polyvalent/cover.webp" alt="Comparatif harnais polyvalents" loading="lazy">
     </div>
@@ -116,7 +116,7 @@ Trouver le bon harnais de randonnée pour un petit chien demande plus d'attentio
       <span>Consulter notre comparatif →</span>
     </div>
   </a>
-  <a href="/equipement/meilleur-harnais-randonnee-grand-chien#tableau-comparatif" class="cta-card cta-card-preview">
+  <a href="/equipement/meilleur-harnais-randonnee-grand-chien/#tableau-comparatif" class="cta-card cta-card-preview">
     <div class="cta-img-preview">
       <img src="/images/equipement/harnais-grand-chien/cover.webp" alt="Comparatif harnais grands chiens" loading="lazy">
     </div>
@@ -125,7 +125,7 @@ Trouver le bon harnais de randonnée pour un petit chien demande plus d'attentio
       <span>Consulter notre comparatif →</span>
     </div>
   </a>
-  <a href="/equipement/meilleur-harnais-randonnee-chien-trail-canicross#tableau-comparatif" class="cta-card cta-card-preview">
+  <a href="/equipement/meilleur-harnais-randonnee-chien-trail-canicross/#tableau-comparatif" class="cta-card cta-card-preview">
     <div class="cta-img-preview">
       <img src="/images/equipement/canicross/cover.webp" alt="Comparatif harnais trail canicross" loading="lazy">
     </div>
@@ -342,7 +342,7 @@ Pour le Ruffwear Hi & Light, le guide des tailles est disponible sur la fiche Am
 
   <details>
     <summary>Peut-on faire du pistage ou courir avec un harnais de randonnée pour petit chien ?<span class="faq-chevron"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></summary>
-    <div class="faq-answer"><p>Pour le pistage, oui, à condition d'avoir un point d'attache adapté à la longe : c'est le rôle de l'anneau ventral du Non-stop Line Harness 5.0. Pour courir, un harnais de randonnée convient tant que le chien tire peu. S'il tire franchement, un harnais de traction dédié est plus adapté : voir notre <a href="/equipement/meilleur-harnais-randonnee-chien-trail-canicross">comparatif des harnais trail et canicross</a>.</p></div>
+    <div class="faq-answer"><p>Pour le pistage, oui, à condition d'avoir un point d'attache adapté à la longe : c'est le rôle de l'anneau ventral du Non-stop Line Harness 5.0. Pour courir, un harnais de randonnée convient tant que le chien tire peu. S'il tire franchement, un harnais de traction dédié est plus adapté : voir notre <a href="/equipement/meilleur-harnais-randonnee-chien-trail-canicross/">comparatif des harnais trail et canicross</a>.</p></div>
   </details>
 
   <details>

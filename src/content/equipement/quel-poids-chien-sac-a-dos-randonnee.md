@@ -42,7 +42,7 @@ Au-delà du poids porté, la conception du sac influence directement le confort 
 
 Nous avons sélectionné les meilleurs modèles selon ces critères dans notre comparatif sac à dos pour chien.
 
-<a href="/equipement/meilleur-sac-a-dos-chien-randonnee" class="inline-cta-card inline-cta-card--wide">
+<a href="/equipement/meilleur-sac-a-dos-chien-randonnee/" class="inline-cta-card inline-cta-card--wide">
   <img src="/images/equipement/sac-a-dos-chien-randonnee/cover.png" alt="Comparatif sacs à dos pour chien de randonnée" loading="lazy">
   <div class="inline-cta-text">
     <div class="inline-cta-title">Meilleur sac à dos pour chien de randonnée</div>

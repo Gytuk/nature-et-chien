@@ -19,13 +19,13 @@ function href(article: typeof allArticles[0]) {
   const route = col === "avant-de-partir" ? "avant-de-partir"
               : col === "sante"           ? "sante-bien-etre"
               :                             "equipement";
-  return `/${route}/${article.id}`;
+  return `/${route}/${article.id}/`;
 }
 
 const pillars = [
   {
     title: "Avant de partir",
-    href: "/avant-de-partir",
+    href: "/avant-de-partir/",
     icon: "🗺️",
     desc: "Législation, distances, première randonnée, bonnes pratiques avant chaque sortie.",
     img: "/images/accueil/card-avant-depart.jpg",
@@ -34,7 +34,7 @@ const pillars = [
   },
   {
     title: "Santé & bien-être",
-    href: "/sante-bien-etre",
+    href: "/sante-bien-etre/",
     icon: "🐾",
     desc: "Hydratation, coussinets, fatigue, chaleur : prenez soin de votre compagnon.",
     img: "/images/accueil/card-sante.jpg",
@@ -43,7 +43,7 @@ const pillars = [
   },
   {
     title: "Équipement",
-    href: "/equipement",
+    href: "/equipement/",
     icon: "🎒",
     desc: "Harnais, gourdes, accessoires : nos guides et comparatifs pour bien choisir.",
     img: "/images/accueil/card-equipement.jpg",
@@ -82,8 +82,8 @@ const pillars = [
           prendre soin de votre compagnon et choisir le bon équipement.
         </p>
         <div class="hero-ctas">
-          <a href="/avant-de-partir/premiere-randonnee-avec-son-chien" class="btn-primary">Préparer ma première randonnée</a>
-          <a href="/equipement" class="btn-outline-hero">
+          <a href="/avant-de-partir/premiere-randonnee-avec-son-chien/" class="btn-primary">Préparer ma première randonnée</a>
+          <a href="/equipement/" class="btn-outline-hero">
             Choisir les bons équipements
             <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true">
               <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/>
@@ -150,7 +150,7 @@ const pillars = [
     <div class="container">
       <div class="section-header">
         <h2 class="section-title">Derniers articles</h2>
-        <a href="/avant-de-partir" class="see-all">Tous les articles →</a>
+        <a href="/avant-de-partir/" class="see-all">Tous les articles →</a>
       </div>
       <div class="articles-grid">
         {recent.map(article => (

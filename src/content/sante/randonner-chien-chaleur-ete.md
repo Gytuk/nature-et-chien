@@ -78,7 +78,7 @@ Les seuils indiqués sont des repères pour la randonnée, **pas pour une balade
           <span class="profile-sub">moins de 12 mois</span><br/>
           <span class="badge-risk badge-eleve">risque élevé</span>
         </td>
-        <td>si vous souhaitez randonner avec un chiot consultez cet article : <a href="/avant-de-partir/randonnee-chiot">Randonnée avec un chiot : ce qu'il faut savoir avant de partir</a></td>
+        <td>si vous souhaitez randonner avec un chiot consultez cet article : <a href="/avant-de-partir/randonnee-chiot/">Randonnée avec un chiot : ce qu'il faut savoir avant de partir</a></td>
         <td>Système de thermorégulation immature. Tendance à ignorer les limites physiques par enthousiasme, ce qui retarde le signal d'arrêt. Imposer des pauses même si le chiot semble vouloir continuer.</td>
       </tr>
       <tr>
@@ -401,7 +401,7 @@ Un chien peu habitué aux fortes chaleurs est **plus vulnérable en début de sa
 
   <details>
     <summary>Quelle quantité d'eau prévoir pour un chien de 25 kg sur une randonnée de 4 heures par 27 °C ?<span class="faq-chevron"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></summary>
-    <div class="faq-answer"><p>Comptez au minimum 1,5 à 2 litres, en plus de l'eau que vous portez pour vous. À cette température et pour cet effort, les besoins peuvent dépasser les estimations habituelles. Une poche à eau de 2 litres dans le sac, associée à une gamelle pliable, est la solution la plus adaptée pour couvrir ce volume sans surcharger. Pour les repères détaillés selon le poids et la température : <a href="/sante-bien-etre/hydratation-chien-randonnee">Comment bien hydrater son chien pendant une randonnée ?</a></p></div>
+    <div class="faq-answer"><p>Comptez au minimum 1,5 à 2 litres, en plus de l'eau que vous portez pour vous. À cette température et pour cet effort, les besoins peuvent dépasser les estimations habituelles. Une poche à eau de 2 litres dans le sac, associée à une gamelle pliable, est la solution la plus adaptée pour couvrir ce volume sans surcharger. Pour les repères détaillés selon le poids et la température : <a href="/sante-bien-etre/hydratation-chien-randonnee/">Comment bien hydrater son chien pendant une randonnée ?</a></p></div>
   </details>
 
   <details>

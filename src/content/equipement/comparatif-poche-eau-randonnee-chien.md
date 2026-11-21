@@ -92,7 +92,7 @@ Dans tous les cas, **la poche à eau ne sert pas à faire boire le chien directe
 **Ces comparatifs pourraient aussi vous intéresser :**
 
 <div class="cta-grid">
-  <a href="/equipement/comparatif-gourde-chien-randonnee#tableau-comparatif" class="cta-card cta-card-preview">
+  <a href="/equipement/comparatif-gourde-chien-randonnee/#tableau-comparatif" class="cta-card cta-card-preview">
     <div class="cta-img-preview">
       <img src="/images/equipement/gourde/cover.webp" alt="Comparatif gourdes chien randonnée" loading="lazy">
     </div>
@@ -101,7 +101,7 @@ Dans tous les cas, **la poche à eau ne sert pas à faire boire le chien directe
       <span>Consulter notre comparatif →</span>
     </div>
   </a>
-  <a href="/equipement/comparatif-gamelle-pliable-chien-randonnee#tableau-comparatif" class="cta-card cta-card-preview">
+  <a href="/equipement/comparatif-gamelle-pliable-chien-randonnee/#tableau-comparatif" class="cta-card cta-card-preview">
     <div class="cta-img-preview">
       <img src="/images/equipement/gamelle-pliable/cover.webp" alt="Comparatif gamelles pliables chien randonnée" loading="lazy">
     </div>
@@ -255,7 +255,7 @@ C'est le point de vigilance principal de tous les réservoirs avec tuyau. **Un t
 
   <details open>
     <summary>Peut-on laisser le chien boire directement au tuyau de la poche à eau ?<span class="faq-chevron"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></summary>
-    <div class="faq-answer"><p>Non, ce n'est pas recommandé. <strong>L'embout s'abîme rapidement et l'hygiène est mauvaise.</strong> Versez toujours l'eau dans une gamelle pliable. C'est l'accessoire complémentaire indispensable : <a href="/equipement/comparatif-gamelle-pliable-chien-randonnee">Meilleure gamelle pliable pour chien en randonnée</a>.</p></div>
+    <div class="faq-answer"><p>Non, ce n'est pas recommandé. <strong>L'embout s'abîme rapidement et l'hygiène est mauvaise.</strong> Versez toujours l'eau dans une gamelle pliable. C'est l'accessoire complémentaire indispensable : <a href="/equipement/comparatif-gamelle-pliable-chien-randonnee/">Meilleure gamelle pliable pour chien en randonnée</a>.</p></div>
   </details>
 
   <details>

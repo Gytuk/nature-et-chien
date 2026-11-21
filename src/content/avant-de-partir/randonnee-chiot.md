@@ -41,7 +41,7 @@ On recommande généralement d'attendre que le chiot ait au moins **8 à 10 mois
 - **Prévoir de l'eau et des pauses** : un chiot se déshydrate et se fatigue vite, [voici comment bien le faire boire](/sante-bien-etre/hydratation-chien-randonnee/)
 - **Équiper correctement** : un harnais confortable, une laisse adaptée et, si besoin, un sac de portage pour le soulager sur les passages difficiles. Pour les petits gabarits, notre comparatif :
 
-<a href="/equipement/meilleur-harnais-randonnee-petit-chien" class="inline-cta-card inline-cta-card--wide">
+<a href="/equipement/meilleur-harnais-randonnee-petit-chien/" class="inline-cta-card inline-cta-card--wide">
   <img src="/images/equipement/harnais-petit-chien/cover.webp" alt="Comparatif harnais de randonnée pour petit chien" loading="lazy">
   <div class="inline-cta-text">
     <div class="inline-cta-title">Meilleur harnais de randonnée pour petit chien</div>
