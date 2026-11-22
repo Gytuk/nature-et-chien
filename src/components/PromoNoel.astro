@@ -1,0 +1,216 @@
+---
+/*
+  Pop-up de Noël vers le guide cadeaux (du 24 novembre au 24 décembre 2026 inclus).
+  - Informatifs : après 10 s de lecture (le visiteur a commencé à faire défiler la page).
+  - Comparatifs : en fin de lecture (85 % du contenu).
+  - Ordinateur : fenêtre au centre ; s'ouvre aussi si la souris quitte la page par le haut.
+  - Mobile : panneau qui monte du bas de l'écran.
+  - Absente du guide cadeaux lui-même. Hors période, tout est retiré avant affichage.
+  - Aperçu avant la période : ajouter ?promo=noel à l'adresse.
+*/
+interface Props { isAffiliate?: boolean }
+const { isAffiliate = false } = Astro.props;
+
+const TARGET = "/equipement/idees-cadeaux-chien-et-maitre/";
+const IMG = "/images/equipement/idees-cadeaux-chien-et-maitre/popup-noel.webp";
+const path = Astro.url.pathname.endsWith("/") ? Astro.url.pathname : `${Astro.url.pathname}/`;
+const isTarget = path === TARGET;
+const type = isAffiliate ? "comparatif" : "informatif";
+---
+
+{!isTarget && (
+  <div id="pn-root" class="pn-root" data-type={type} hidden>
+    <div class="pn-backdrop" hidden></div>
+    <div class="pn-pop" role="dialog" aria-labelledby="pn-title" hidden>
+      <button class="pn-close" type="button" aria-label="Fermer">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" /></svg>
+      </button>
+      <img class="pn-pop__img" src={IMG} alt="" width="120" height="120" loading="lazy" decoding="async" />
+      <div class="pn-pop__body">
+        <span class="pn-kicker">Noël approche</span>
+        <p class="pn-pop__title" id="pn-title">10 idées cadeaux pour chien et maître</p>
+        <p class="pn-pop__text">Des cadeaux utiles qui font plaisir au chien comme à son maître.</p>
+        <a class="pn-pop__cta" href={TARGET}>Voir les idées</a>
+        <button class="pn-later" type="button">Non merci</button>
+      </div>
+    </div>
+  </div>
+)}
+
+{!isTarget && (
+  <script is:inline>
+  (function () {
+    var root = document.getElementById("pn-root");
+    if (!root) return;
+
+    var force = /[?&]promo=noel\b/.test(location.search);
+    var now = new Date();
+    var start = new Date(2026, 10, 24);   // 24 novembre 2026, 0 h
+    var end = new Date(2026, 11, 25);     // jusqu'au 24 décembre inclus
+    if (!force && (now < start || now >= end)) { root.remove(); return; }
+    root.hidden = false;
+
+    var type = root.getAttribute("data-type");
+    var content = document.querySelector(".article-content");
+    var pop = root.querySelector(".pn-pop");
+    var backdrop = root.querySelector(".pn-backdrop");
+    var mobile = window.matchMedia("(max-width: 767px)").matches;
+    var format = mobile ? "panneau" : "fenetre";
+
+    function store(kind, k, v) {
+      try {
+        var s = kind === "local" ? localStorage : sessionStorage;
+        if (v === undefined) return s.getItem(k);
+        s.setItem(k, v);
+      } catch (e) { return null; }
+    }
+    function track(action) {
+      if (typeof gtag === "function") gtag("event", "promo_noel_" + action, { promo_format: format, page_type: type });
+    }
+
+    // Une fois par visite ; fermée = 3 jours sans ; cliquée = plus jamais
+    var closedAt = +store("local", "pnClosedAt") || 0;
+    var blocked = !force && (store("local", "pnClicked") || store("session", "pnShown") || (Date.now() - closedAt < 3 * 864e5));
+    if (blocked) return;
+
+    var t0 = Date.now();
+    var shown = false;
+    var scrolled = false;
+
+    function onKey(e) { if (e.key === "Escape") close(); }
+    function open() {
+      if (shown || document.visibilityState === "hidden") return;
+      shown = true;
+      store("session", "pnShown", "1");
+      pop.classList.add(mobile ? "pn-pop--sheet" : "pn-pop--modal");
+      if (!mobile) { backdrop.hidden = false; pop.setAttribute("aria-modal", "true"); }
+      pop.hidden = false;
+      requestAnimationFrame(function () { requestAnimationFrame(function () {
+        pop.classList.add("is-open"); backdrop.classList.add("is-open");
+      }); });
+      document.addEventListener("keydown", onKey);
+      track("vue");
+    }
+    function close() {
+      pop.classList.remove("is-open"); backdrop.classList.remove("is-open");
+      setTimeout(function () { pop.hidden = true; backdrop.hidden = true; }, 300);
+      document.removeEventListener("keydown", onKey);
+      store("local", "pnClosedAt", String(Date.now()));
+      track("fermeture");
+    }
+    root.querySelector(".pn-close").addEventListener("click", close);
+    root.querySelector(".pn-later").addEventListener("click", close);
+    backdrop.addEventListener("click", close);
+    root.querySelector(".pn-pop__cta").addEventListener("click", function () {
+      store("local", "pnClicked", "1"); track("clic");
+    });
+
+    function progress() {
+      if (!content) return 0;
+      var r = content.getBoundingClientRect();
+      var total = r.height - window.innerHeight;
+      return total <= 0 ? 1 : Math.min(1, Math.max(0, -r.top / total));
+    }
+
+    if (type === "informatif") {
+      // Après 10 s de lecture, à condition que le visiteur ait commencé à défiler
+      var delay = force ? 3000 : 10000;
+      window.addEventListener("scroll", function () {
+        scrolled = true;
+        if (Date.now() - t0 >= delay) open();
+      }, { passive: true });
+      setTimeout(function () { if (scrolled) open(); }, delay);
+    } else {
+      // Comparatifs : en fin de lecture, quand la FAQ (ou la fin du contenu) arrive à l'écran
+      var endMark = content && (content.querySelector(".nc-faq-accordion") || content.lastElementChild);
+      var minDelay = force ? 1000 : 5000;
+      function tryOpenAtEnd() {
+        var wait = minDelay - (Date.now() - t0);
+        if (wait <= 0) open(); else setTimeout(tryOpenAtEnd, wait);
+      }
+      if (endMark && "IntersectionObserver" in window) {
+        var io = new IntersectionObserver(function (entries) {
+          if (entries[0].isIntersecting) { io.disconnect(); tryOpenAtEnd(); }
+        });
+        io.observe(endMark);
+      } else {
+        window.addEventListener("scroll", function () {
+          if (progress() >= 0.85) tryOpenAtEnd();
+        }, { passive: true });
+      }
+    }
+
+    // Ordinateur : la souris quitte la page par le haut (rattrape ceux qui partent tôt)
+    if (!mobile) {
+      document.addEventListener("mouseout", function (e) {
+        if (!e.relatedTarget && e.clientY <= 0 && Date.now() - t0 > 3000) open();
+      });
+    }
+  })();
+  </script>
+)}
+
+<style>
+  .pn-pop[hidden], .pn-backdrop[hidden], .pn-root[hidden] { display: none; }
+
+  .pn-kicker {
+    display: inline-block; align-self: flex-start;
+    font-size: .72rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase;
+    color: #fff; background: #b5352c; border-radius: 999px; padding: .22rem .7rem;
+  }
+
+  .pn-pop {
+    position: fixed; z-index: 1000; background: #fff; color: var(--color-text);
+    box-shadow: 0 18px 50px -12px rgba(0, 0, 0, .35);
+    display: flex; gap: 1rem; align-items: center;
+  }
+  .pn-pop__img { width: 120px; height: 120px; flex-shrink: 0; border-radius: 12px; margin: 0; }
+  .pn-pop__body { display: flex; flex-direction: column; gap: .45rem; min-width: 0; }
+  .pn-pop__title { margin: 0; font-size: 1.2rem; font-weight: 700; line-height: 1.25; color: var(--color-forest); }
+  .pn-pop__text { margin: 0; font-size: .92rem; line-height: 1.45; color: var(--color-text-soft); }
+  .pn-pop__cta {
+    display: block; text-align: center; margin-top: .3rem;
+    background: var(--color-forest); color: #fff; font-weight: 700; text-decoration: none;
+    border-radius: 10px; padding: .8rem 1rem;
+  }
+  .pn-pop__cta:hover { background: var(--color-forest-light); color: #fff; }
+  .pn-later {
+    background: none; border: 0; padding: .2rem; cursor: pointer;
+    font-size: .82rem; color: var(--color-text-soft); text-decoration: underline;
+  }
+  .pn-close {
+    position: absolute; top: .55rem; right: .55rem; width: 40px; height: 40px;
+    display: grid; place-items: center; border: 0; border-radius: 50%;
+    background: var(--color-cream); cursor: pointer;
+  }
+  .pn-close svg { width: 18px; height: 18px; stroke: var(--color-text); stroke-width: 2.2; stroke-linecap: round; fill: none; }
+
+  /* Mobile : panneau qui monte du bas */
+  .pn-pop--sheet {
+    left: 0; right: 0; bottom: 0; padding: 1.3rem 1.1rem calc(1.1rem + env(safe-area-inset-bottom));
+    border-radius: 18px 18px 0 0; align-items: flex-start;
+    transform: translateY(105%); transition: transform .35s ease;
+  }
+  .pn-pop--sheet .pn-pop__img { width: 96px; height: 96px; }
+  .pn-pop--sheet .pn-pop__body { padding-right: 2.4rem; }
+  .pn-pop--sheet.is-open { transform: translateY(0); }
+
+  /* Ordinateur : fenêtre au centre */
+  .pn-backdrop {
+    position: fixed; inset: 0; z-index: 999; background: rgba(20, 30, 20, .45);
+    opacity: 0; transition: opacity .3s ease;
+  }
+  .pn-backdrop.is-open { opacity: 1; }
+  .pn-pop--modal {
+    left: 50%; top: 50%; width: min(560px, calc(100vw - 2rem));
+    padding: 1.6rem 1.6rem 1.4rem; border-radius: 18px;
+    transform: translate(-50%, -46%); opacity: 0; transition: transform .3s ease, opacity .3s ease;
+  }
+  .pn-pop--modal .pn-pop__img { width: 170px; height: 170px; }
+  .pn-pop--modal .pn-pop__title { font-size: 1.45rem; }
+  .pn-pop--modal.is-open { transform: translate(-50%, -50%); opacity: 1; }
+
+  @media (prefers-reduced-motion: reduce) {
+    .pn-pop, .pn-backdrop { transition: none; }
+  }
+</style>

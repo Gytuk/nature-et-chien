@@ -3,6 +3,7 @@ interface RelatedItem {
   title: string;
   href: string;
   category: string;
+  promo?: string;   // bandeau mis en avant (ex. « Spécial Noël »)
 }
 interface Props { items: RelatedItem[]; }
 const { items } = Astro.props;
@@ -25,8 +26,9 @@ const categoryAccent: Record<string, string> = {
     <p class="related-label">À lire aussi</p>
     <div class="related-grid">
       {items.map(item => (
-        <a href={item.href} class="related-card" style={`--accent: ${categoryAccent[item.category]}`}>
+        <a href={item.href} class:list={["related-card", item.promo && "related-card--promo"]} style={`--accent: ${item.promo ? "#b5352c" : categoryAccent[item.category]}`}>
           <span class="related-card-accent"></span>
+          {item.promo && <span class="related-card-ribbon">{item.promo}</span>}
           <span class="related-card-body">
             <span class="related-card-cat">{categoryLabels[item.category]}</span>
             <span class="related-card-title">{item.title}</span>
@@ -89,6 +91,34 @@ const categoryAccent: Record<string, string> = {
   height: 4px;
   background: var(--accent);
   flex-shrink: 0;
+}
+
+/* Carte mise en avant (campagne) : liseré rouge et ruban en diagonale dans le coin */
+.related-card--promo {
+  border-color: #b5352c;
+  border-width: 2px;
+}
+.related-card--promo .related-card-body {
+  padding-right: 3.6rem;
+}
+.related-card-ribbon {
+  position: absolute;
+  top: 24px;
+  right: -40px;
+  width: 150px;
+  transform: rotate(45deg);
+  background: #b5352c;
+  color: #fff;
+  text-align: center;
+  font-size: 0.64rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  line-height: 1;
+  padding: 0.42rem 0;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.22);
+  z-index: 1;
+  pointer-events: none;
 }
 
 .related-card-body {

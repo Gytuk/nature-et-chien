@@ -14,6 +14,7 @@ export interface RelatedItem {
   title: string;
   href: string;
   category: string;
+  promo?: string;
 }
 
 const URL_PREFIX: Record<string, string> = {

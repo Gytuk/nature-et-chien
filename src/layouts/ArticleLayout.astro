@@ -2,9 +2,11 @@
 import BaseLayout from "./BaseLayout.astro";
 import Breadcrumb from "../components/Breadcrumb.astro";
 import RelatedArticles from "../components/RelatedArticles.astro";
+import PromoNoel from "../components/PromoNoel.astro";
 import TableOfContents from "../components/TableOfContents.astro";
+import { getEntry } from "astro:content";
 
-interface RelatedItem { title: string; href: string; category: string; }
+interface RelatedItem { title: string; href: string; category: string; promo?: string; }
 
 interface Heading { depth: number; slug: string; text: string; }
 
@@ -47,6 +49,22 @@ const categoryMeta: Record<string, { label: string; href: string }> = {
 };
 
 const { label: catLabel, href: catHref } = categoryMeta[category];
+
+// Campagne de Noël : le guide cadeaux en tête du bloc « À lire aussi », avec un bandeau.
+// Calculé au build : disparaît au premier build après le 24 décembre 2026.
+const GIFT_SLUG = "idees-cadeaux-chien-et-maitre";
+const GIFT_HREF = `/equipement/${GIFT_SLUG}/`;
+const currentPath = Astro.url.pathname.endsWith("/") ? Astro.url.pathname : `${Astro.url.pathname}/`;
+let relatedItems = related;
+if (new Date() < new Date(2026, 11, 25) && currentPath !== GIFT_HREF) {
+  const gift = await getEntry("equipement", GIFT_SLUG);
+  if (gift) {
+    relatedItems = [
+      { title: gift.data.title, href: GIFT_HREF, category: "equipement", promo: "Spécial Noël" },
+      ...related.filter((r) => r.href !== GIFT_HREF).slice(0, 2),
+    ];
+  }
+}
 
 const dateFormatted = new Intl.DateTimeFormat("fr-FR", {
   day: "numeric", month: "long", year: "numeric"
@@ -191,8 +209,11 @@ const schema = JSON.stringify({
         <slot />
       </div>
 
+      <!-- Campagne de Noël vers le guide cadeaux (24/11 au 24/12/2026, s'arrête seule) -->
+      <PromoNoel isAffiliate={isAffiliate} />
+
       <!-- Articles liés -->
-      {related.length > 0 && <RelatedArticles items={related} />}
+      {relatedItems.length > 0 && <RelatedArticles items={relatedItems} />}
 
     </div>
   </div>
