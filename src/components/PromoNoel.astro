@@ -85,9 +85,8 @@ const type = isAffiliate ? "comparatif" : "informatif";
       pop.classList.add(mobile ? "pn-pop--sheet" : "pn-pop--modal");
       if (!mobile) { backdrop.hidden = false; pop.setAttribute("aria-modal", "true"); }
       pop.hidden = false;
-      requestAnimationFrame(function () { requestAnimationFrame(function () {
-        pop.classList.add("is-open"); backdrop.classList.add("is-open");
-      }); });
+      void pop.offsetWidth;   // force le navigateur à prendre en compte l'état fermé, puis lance l'animation
+      pop.classList.add("is-open"); backdrop.classList.add("is-open");
       document.addEventListener("keydown", onKey);
       track("vue");
     }
