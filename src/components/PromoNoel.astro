@@ -25,7 +25,9 @@ const type = isAffiliate ? "comparatif" : "informatif";
       <button class="pn-close" type="button" aria-label="Fermer">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" /></svg>
       </button>
-      <img class="pn-pop__img" src={IMG} alt="" width="120" height="120" loading="lazy" decoding="async" />
+      <a class="pn-pop__imglink" href={TARGET} tabindex="-1" aria-hidden="true">
+        <img class="pn-pop__img" src={IMG} alt="" width="120" height="120" loading="lazy" decoding="async" />
+      </a>
       <div class="pn-pop__body">
         <span class="pn-kicker">Noël approche</span>
         <p class="pn-pop__title" id="pn-title">10 idées cadeaux pour chien et maître</p>
@@ -100,8 +102,9 @@ const type = isAffiliate ? "comparatif" : "informatif";
     root.querySelector(".pn-close").addEventListener("click", close);
     root.querySelector(".pn-later").addEventListener("click", close);
     backdrop.addEventListener("click", close);
-    root.querySelector(".pn-pop__cta").addEventListener("click", function () {
-      store("local", "pnClicked", "1"); track("clic");
+    // Bouton et image mènent au guide
+    root.querySelectorAll(".pn-pop__cta, .pn-pop__imglink").forEach(function (a) {
+      a.addEventListener("click", function () { store("local", "pnClicked", "1"); track("clic"); });
     });
 
     function progress() {
@@ -163,7 +166,9 @@ const type = isAffiliate ? "comparatif" : "informatif";
     box-shadow: 0 18px 50px -12px rgba(0, 0, 0, .35);
     display: flex; gap: 1rem; align-items: center;
   }
-  .pn-pop__img { width: 120px; height: 120px; flex-shrink: 0; border-radius: 12px; margin: 0; }
+  .pn-pop__imglink { display: block; flex-shrink: 0; line-height: 0; border-radius: 12px; transition: opacity .2s; }
+  .pn-pop__imglink:hover { opacity: .9; }
+  .pn-pop__img { width: 120px; height: 120px; max-width: none; aspect-ratio: 1; object-fit: cover; flex-shrink: 0; border-radius: 12px; margin: 0; }
   .pn-pop__body { display: flex; flex-direction: column; gap: .45rem; min-width: 0; }
   .pn-pop__title { margin: 0; font-size: 1.2rem; font-weight: 700; line-height: 1.25; color: var(--color-forest); }
   .pn-pop__text { margin: 0; font-size: .92rem; line-height: 1.45; color: var(--color-text-soft); }

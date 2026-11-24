@@ -26,7 +26,7 @@ const categoryAccent: Record<string, string> = {
     <p class="related-label">À lire aussi</p>
     <div class="related-grid">
       {items.map(item => (
-        <a href={item.href} class:list={["related-card", item.promo && "related-card--promo"]} style={`--accent: ${item.promo ? "#b5352c" : categoryAccent[item.category]}`}>
+        <a href={item.href} class:list={["related-card", item.promo && "related-card--promo"]} style={`--accent: ${item.promo ? "#b5352c" : categoryAccent[item.category]}`} data-promo-card={item.promo ? "" : undefined}>
           <span class="related-card-accent"></span>
           {item.promo && <span class="related-card-ribbon">{item.promo}</span>}
           <span class="related-card-body">
@@ -44,6 +44,17 @@ const categoryAccent: Record<string, string> = {
       ))}
     </div>
   </aside>
+)}
+
+{items.some((item) => item.promo) && (
+  <script is:inline>
+  // Clic sur la carte mise en avant (campagne de Noël), distinct des clics de la pop-up
+  document.querySelectorAll("[data-promo-card]").forEach(function (a) {
+    a.addEventListener("click", function () {
+      if (typeof gtag === "function") gtag("event", "carte_noel_clic");
+    });
+  });
+  </script>
 )}
 
 <style>
