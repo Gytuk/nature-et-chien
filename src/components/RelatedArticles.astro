@@ -48,12 +48,14 @@ const categoryAccent: Record<string, string> = {
 
 {items.some((item) => item.promo) && (
   <script is:inline>
-  // Clic sur la carte mise en avant (campagne de Noël), distinct des clics de la pop-up
-  document.querySelectorAll("[data-promo-card]").forEach(function (a) {
-    a.addEventListener("click", function () {
-      if (typeof gtag === "function") gtag("event", "carte_noel_clic");
+  // Clic sur la carte mise en avant (campagne de Noël), distinct des clics de la pop-up.
+  // Envoi GA4 par la file dataLayer : la fonction gtag du site n'est pas globale.
+  (function () {
+    function ga() { (window.dataLayer = window.dataLayer || []).push(arguments); }
+    document.querySelectorAll("[data-promo-card]").forEach(function (a) {
+      a.addEventListener("click", function () { ga("event", "carte_noel_clic"); });
     });
-  });
+  })();
   </script>
 )}
 

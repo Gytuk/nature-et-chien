@@ -66,8 +66,11 @@ const type = isAffiliate ? "comparatif" : "informatif";
         s.setItem(k, v);
       } catch (e) { return null; }
     }
+    // Envoi GA4 par la file dataLayer : la fonction gtag du site n'est pas globale
+    // (Astro l'enferme dans un module au build), on ne peut donc pas l'appeler d'ici.
+    function ga() { (window.dataLayer = window.dataLayer || []).push(arguments); }
     function track(action) {
-      if (typeof gtag === "function") gtag("event", "promo_noel_" + action, { promo_format: format, page_type: type });
+      ga("event", "promo_noel_" + action, { promo_format: format, page_type: type });
     }
 
     // Une fois par visite ; fermée = 3 jours sans ; cliquée = plus jamais
