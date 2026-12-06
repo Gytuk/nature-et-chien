@@ -48,11 +48,11 @@ Choisir le bon harnais de randonnée pour un grand chien n'est pas anodin : un d
 </div>
 
 <div class="cmp-card cmp-card--featured">
-  <div class="cmp-card__badge">★ Meilleur qualité-prix</div>
+  <div class="cmp-card__badge">★ Léger et réglable</div>
   <a class="cmp-card__thumb" href="https://link.amazon/B0eXZiE0s" target="_blank" rel="nofollow sponsored"><img src="/images/equipement/harnais-grand-chien/kurgo-journey-air-harnais-pour-chien.webp" alt="Harnais Kurgo Journey Air bleu et gris, avec poignée et double attache, pour grand chien" loading="lazy"></a>
   <div class="cmp-card__body">
     <h3 class="cmp-card__name">Kurgo Journey Air</h3>
-    <p class="cmp-card__pitch">Léger et rembourré à l'avant, avec une poignée pour aider votre chien sur les passages délicats et un anneau frontal si votre chien tire. Tout l'essentiel d'un harnais de randonnée pour grand chien, à prix intermédiaire.</p>
+    <p class="cmp-card__pitch">Quatre points de réglage pour bien tenir sur un dos large, une poignée pour les passages délicats et un anneau frontal si votre chien tire. Tout l'essentiel d'un harnais de randonnée pour grand chien, sans le poids d'un harnais de traction.</p>
     <ul class="cmp-card__specs">
       <li>Poignée dorsale</li>
       <li>Double attache</li>
