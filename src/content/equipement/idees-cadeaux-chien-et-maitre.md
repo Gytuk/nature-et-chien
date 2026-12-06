@@ -2,6 +2,7 @@
 title: "Les 10 meilleures idées cadeaux pour chien et maître"
 description: "Dix cadeaux utiles pour les balades, l'hiver, le retour à la maison et la sécurité, à offrir au chien comme à son maître, pour Noël ou un anniversaire."
 publishDate: 2026-11-22
+updatedDate: 2026-12-06
 category: equipement
 tags: [cadeaux, noël, anniversaire, équipement, chien, balade]
 isAffiliate: true
@@ -162,21 +163,21 @@ Les cadeaux qu'on sort à chaque promenade, du tour du quartier à la randonnée
 
 Le sel sur les trottoirs, la neige, la nuit qui tombe tôt : l'hiver complique les sorties. Ces deux cadeaux les rendent bien plus agréables.
 
-### <a href="https://link.amazon/B06yeSAiA" class="prc-heading-link" target="_blank" rel="nofollow sponsored">Une cire pour protéger les pattes du sel et de la neige</a>
+### <a href="https://link.amazon/B025BHBVn" class="prc-heading-link" target="_blank" rel="nofollow sponsored">Une cire pour protéger les pattes du sel et de la neige</a>
 
 <div class="prc">
   <div class="prc__top">
     <div class="prc__img-wrap">
-      <a href="https://link.amazon/B06yeSAiA" target="_blank" rel="nofollow sponsored"><img src="/images/equipement/idees-cadeaux-chien-et-maitre/mushers-secret-60g.webp" alt="Pot de cire Musher's Secret 60 g pour coussinets de chien" loading="lazy"></a>
+      <a href="https://link.amazon/B025BHBVn" target="_blank" rel="nofollow sponsored"><img src="/images/equipement/idees-cadeaux-chien-et-maitre/mushers-secret-200g.webp" alt="Pot de cire Musher's Secret 200 g pour coussinets de chien" loading="lazy"></a>
     </div>
     <div class="prc__info">
-      <div class="prc__price"><span class="prc__price-val">≈ 28 €</span><span class="prc__tag">Pour le chien</span></div>
+      <div class="prc__price"><span class="prc__price-val">≈ 44 €</span><span class="prc__tag">Pour le chien</span></div>
       <p class="prc__desc">Une fine couche sur les coussinets avant de sortir, et la balade d'hiver se passe mieux. La marque Musher's Secret conçoit cette cire comme une barrière contre le sel de déneigement, la neige et la glace. Elle est à base de cires naturelles et sans parfum.</p>
     </div>
   </div>
   <div class="prc__footer">
-    <p class="prc__ideal"><strong>À savoir</strong> · le petit pot de 60 g permet de découvrir ; pour un chien qui sort souvent dans la neige, le pot de 200 g revient moins cher. Des coussinets fissurés ou qui saignent, c'est pour le vétérinaire.</p>
-    <a href="https://link.amazon/B06yeSAiA" class="prc__btn" target="_blank" rel="nofollow sponsored">Voir le prix sur Amazon →</a>
+    <p class="prc__ideal"><strong>À savoir</strong> · le pot de 200 g dure longtemps, car une fine couche suffit à chaque sortie. Des coussinets fissurés ou qui saignent, c'est pour le vétérinaire.</p>
+    <a href="https://link.amazon/B025BHBVn" class="prc__btn" target="_blank" rel="nofollow sponsored">Voir le prix sur Amazon →</a>
   </div>
 </div>
 
@@ -338,7 +339,7 @@ D'abord les cadeaux à taille précise : harnais, manteau, chaussons. Sans le to
 
   <details>
     <summary>Quel budget prévoir pour un cadeau de chien ?<span class="faq-chevron"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></summary>
-    <div class="faq-answer"><p>Comptez 25 à 40 € : c'est le prix de 8 des 10 idées de cette sélection, relevé le 22 novembre 2026. Au-delà, on passe à un équipement plus important, comme la housse de banquette ou le GPS, qui demande en plus un abonnement.</p></div>
+    <div class="faq-answer"><p>Comptez 25 à 40 € : c'est le prix de 7 des 10 idées de cette sélection, relevé le 22 novembre 2026. La cire pour les pattes est à ≈ 44 €, pour un pot de 200 g qui dure longtemps. Au-delà, on passe à un équipement plus important, comme la housse de banquette ou le GPS, qui demande en plus un abonnement.</p></div>
   </details>
 
   <details>

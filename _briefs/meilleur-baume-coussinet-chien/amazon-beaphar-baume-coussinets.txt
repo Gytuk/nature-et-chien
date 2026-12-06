@@ -1,0 +1,27 @@
+PRODUIT : Beaphar Baume Coussinets Plantaires (Voetbalsem, Foot Balsam), tube de 40 ml, EAN 8711231117628
+Source : Amazon.fr, fournie par Tom le 2026-12-06 (captures + copier-coller + image produit)
+Lien affilié : à fournir par Tom
+Image produit : img-beaphar-baume-coussinets.png (dans ce dossier)
+
+=== Relevé capture (2026-12-06) ===
+Titre : Beaphar – Baume Coussinets pour Chien – À l'Huile d'Arbre à Thé, Glycérine & Cire d'Abeille – Adoucit Les Coussinets/museau & Lutte Contre Les crevasses – Protège du Froid/Chaleur/irritations – 40 ML
+Vendu via : boutique Beaphar ; badge « Choix d'Amazon » ; plus de 100 achetés le mois dernier
+Prix : 6,31 € (157,75 €/l, ≈ 16 € les 100 ml) ; coupon 15 % sur l'option « Prévoyez et Économisez »
+Note et nombre d'avis : NE PAS PUBLIER
+
+=== À propos de cet article (copier-coller Amazon) ===
+PROTÈGE LES COUSSINETS : formulé pour protéger les coussinets plantaires contre le froid, la chaleur et la saleté.
+RÉPARE LES COUSSINETS : adoucit les coussinets, agit contre les crevasses et prévient les irritations et les coupures. Peut être utilisé pour protéger le museau.
+CONSEILS D'UTILISATION : appliquer le baume en petite quantité sur les coussinets ou le museau, chaque fois que votre animal sort, en particulier en hiver. Essuyer l'excédent de crème.
+COMPOSITION : « Il contient de la propolis, de l'huile d'arbre à thé (purifie et nourrit) et de la glycérine (empêche la déshydratation). »
+
+=== CONTRADICTION SUR LA COMPOSITION (vérifiée le 2026-12-06) ===
+- Fiche officielle Beaphar, https://www.beaphar.com/product/11762-feet-balsam/ (même EAN 8711231117628) [Fabricant] : « Active ingredient(s) : Vaseline » ; « especially suited to protect the pads of dog and cat paws from road salt, dirt and hot road surfaces. It softens pads and prevents chapping, splitting and irritation » ; crème, 40 ml, chien et chat. Aucune mention d'arbre à thé, de propolis, de glycérine ni de cire d'abeille
+- Revendeurs concordants [Tiers] : paraffine, vaseline, cire microcristalline (Pharma GDD, Redcare, La Santé, Soin et Nature en FR, DE et EN, VetSend au Royaume-Uni)
+- Conclusion : description Amazon très probablement erronée (rédigée par le vendeur). Le visuel Amazon montre bien la boîte multilingue du produit EAN 8711231117628
+- Vérification définitive : photo de la composition sur la boîte (Tom), ou demande à Beaphar France (info@fr.beaphar.com)
+
+=== Vigilance rédaction ===
+- Publier : actif = vaseline selon Beaphar ; petite quantité sur les coussinets ou le museau à chaque sortie, surtout en hiver, essuyer l'excédent
+- Signaler la contradiction de la page Amazon dans les limites de la fiche (le lecteur verra « huile d'arbre à thé » dans le titre en cliquant)
+- Ne pas publier : « répare », « protège de la chaleur », « prévient les coupures »
