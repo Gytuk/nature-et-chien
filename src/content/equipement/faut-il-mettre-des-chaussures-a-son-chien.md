@@ -79,6 +79,17 @@ La plupart du temps. Sur une balade quotidienne, un sentier de terre ou en sous-
 
 Les gestes et les soins sont détaillés dans notre guide [comment protéger les pattes de son chien dans la neige](/sante-bien-etre/proteger-pattes-chien-neige/). Un baume ne protège pas d'une croûte coupante : sur ce terrain, seule une barrière physique fonctionne.
 
+Pour choisir un baume, nous avons comparé des produits conçus pour le chien, sans ingrédient à risque s'il se lèche les pattes.
+
+<a href="/equipement/meilleur-baume-coussinet-chien/" class="inline-cta-card inline-cta-card--wide">
+  <img src="/images/equipement/meilleur-baume-coussinet-chien/cover.webp" alt="Comparatif des baumes et crèmes pour coussinets de chien" loading="lazy">
+  <div class="inline-cta-text">
+    <div class="inline-cta-title">Meilleur baume coussinet chien : comparatif 2027</div>
+    <div class="inline-cta-desc">Musher's Secret, Beaphar et MP Labo : deux baumes pour protéger, une crème pour soigner.</div>
+    <span class="inline-cta-btn">Consulter le comparatif →</span>
+  </div>
+</a>
+
 ---
 
 ## Quels sont les inconvénients des chaussures pour chien ?

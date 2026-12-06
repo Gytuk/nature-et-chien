@@ -62,6 +62,17 @@ La bonne protection dépend du terrain, pas du thermomètre. Un baume suffit sou
 
 **Baume et vaseline** forment un film gras qui limite le contact avec la neige et le sel. Les vétérinaires de l'AVMA citent les produits à base de vaseline ou de lanoline. Un baume conçu pour les coussinets pénètre mieux et laisse moins de traces dans la maison. Appliquez une fine couche juste avant de partir, et frottez bien entre les doigts : la neige y accroche moins.
 
+Ne confondez pas protéger et soigner : une cire ou de la vaseline fait barrière juste avant la sortie, alors qu'une crème s'applique à la maison pour assouplir des coussinets déjà secs ou gercés. Nous avons comparé les deux types de produits, en écartant ceux qui contiennent des ingrédients à risque pour un chien qui se lèche les pattes.
+
+<a href="/equipement/meilleur-baume-coussinet-chien/" class="inline-cta-card inline-cta-card--wide">
+  <img src="/images/equipement/meilleur-baume-coussinet-chien/cover.webp" alt="Comparatif des baumes et crèmes pour coussinets de chien" loading="lazy">
+  <div class="inline-cta-text">
+    <div class="inline-cta-title">Meilleur baume coussinet chien : comparatif 2027</div>
+    <div class="inline-cta-desc">Musher's Secret, Beaphar et MP Labo : deux baumes pour protéger, une crème pour soigner.</div>
+    <span class="inline-cta-btn">Consulter le comparatif →</span>
+  </div>
+</a>
+
 **Les chaussons** sont la seule protection contre une croûte coupante. Ils restent aussi la solution la plus sûre sur le sel. Leur efficacité dépend de deux choses : une taille ajustée à la largeur de la patte, et un chien habitué à les porter avant la sortie. Aucune étude n'a comparé l'efficacité des chaussons et des baumes : beaucoup de propriétaires combinent les deux. Vous hésitez encore ? Notre guide [faut-il mettre des chaussures à son chien](/equipement/faut-il-mettre-des-chaussures-a-son-chien/) vous aide à décider selon votre sortie.
 
 Si vous envisagez des chaussons, nous avons comparé plusieurs modèles selon le type de neige et leur tenue sur la patte.

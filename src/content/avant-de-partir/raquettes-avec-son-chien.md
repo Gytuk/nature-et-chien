@@ -133,6 +133,11 @@ Dans le sac, quelle que soit la pratique :
       <span class="nc-gear__text"><strong>Chaussons pour la neige</strong><span>Contre la glace entre les doigts et le sel des parkings.</span></span>
       <span class="nc-gear__arrow" aria-hidden="true">→</span>
     </a>
+    <a href="/equipement/meilleur-baume-coussinet-chien/" class="nc-gear__row">
+      <img src="/images/equipement/meilleur-baume-coussinet-chien/cover.webp" alt="Comparatif baumes pour coussinets de chien" loading="lazy">
+      <span class="nc-gear__text"><strong>Baume pour coussinets</strong><span>Une fine couche avant de partir, contre le sel et la neige.</span></span>
+      <span class="nc-gear__arrow" aria-hidden="true">→</span>
+    </a>
     <a href="/equipement/meilleur-manteau-pour-chien/" class="nc-gear__row">
       <img src="/images/equipement/manteau%20pour%20chien/cover.png" alt="Comparatif manteaux pour chien" loading="lazy">
       <span class="nc-gear__text"><strong>Manteau pour chien</strong><span>Pour couvrir un chien à poil ras pendant les pauses.</span></span>
