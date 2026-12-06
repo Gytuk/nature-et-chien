@@ -2,7 +2,7 @@
 
 > Référence de tous les articles publiés, à consulter avant de rédiger pour placer des liens internes pertinents.
 > Généré automatiquement par scripts/generate-maillage.mjs à chaque commit touchant un article.
-> Dernière mise à jour : 2026-11-22
+> Dernière mise à jour : 2026-12-06
 
 ---
 
@@ -97,3 +97,4 @@ Articles comparatifs avec liens affiliés. Cibles de conversion prioritaires.
 | Meilleur imperméable pour chien : comparatif 2026 | /equipement/meilleur-impermeable-pour-chien/ | Comparateur affilié |
 | Meilleur chausson pour chien neige : comparatif 2026 | /equipement/meilleur-chausson-pour-chien-neige/ | Comparateur affilié |
 | Les 10 meilleures idées cadeaux pour chien et maître | /equipement/idees-cadeaux-chien-et-maitre/ | Comparateur affilié |
+| Meilleur baume coussinet chien : comparatif 2027 | /equipement/meilleur-baume-coussinet-chien/ | Comparateur affilié |
