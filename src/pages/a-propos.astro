@@ -4,7 +4,7 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 
 <BaseLayout
   title="À propos - Nature & Chien"
-  description="Qui se cache derrière Nature & Chien ? La passion de la randonnée avec un chien, l'envie de partager des conseils fiables, et quelques années de sentiers parcourus ensemble."
+  description="Qui est derrière Nature & Chien et comment les articles sont préparés : sources officielles, informations recoupées et conseils concrets."
 >
 
   <div class="about-page">
@@ -12,10 +12,11 @@ import BaseLayout from "../layouts/BaseLayout.astro";
     <!-- Hero -->
     <section class="about-hero">
       <div class="container about-hero-inner">
-        <div class="about-avatar" aria-hidden="true">🐾</div>
+        <img src="/logo-dessin.webp" alt="" class="about-logo" width="127" height="88" />
         <h1>À propos de Nature&nbsp;&amp;&nbsp;Chien</h1>
         <p class="about-tagline">
-          Randonner avec son chien, c'est partager quelque chose d'unique. Ce site est né de cette conviction.
+          Des réponses fiables aux questions concrètes que pose une randonnée avec son chien,
+          de la préparation au retour.
         </p>
       </div>
     </section>
@@ -26,7 +27,7 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 
         <div class="about-main prose">
 
-          <h2>D'où vient ce site ?</h2>
+          <h2>Pourquoi ce site ?</h2>
           <p>
             Nature &amp; Chien est né d'un constat simple : on trouve plein de guides de randonnée
             pour humains, mais peu qui prennent vraiment en compte le compagnon à quatre pattes.
@@ -34,64 +35,78 @@ import BaseLayout from "../layouts/BaseLayout.astro";
             équipement adapté, règles d'accès, hydratation, gestion des imprévus.
           </p>
           <p>
-            Ce site rassemble les informations que j'aurais aimé avoir quand j'ai commencé à randonner
-            avec mon chien : claires, vérifiées, sans jargon inutile.
+            Les réponses existent, mais elles sont éparpillées entre textes de loi, publications
+            vétérinaires, forums et fiches produits, et elles se contredisent souvent. Ce site fait
+            ce travail de tri : rassembler l'information, la vérifier, puis la présenter sous forme
+            de repères clairs, utilisables pour préparer une vraie sortie.
           </p>
 
           <h2>Qui est derrière ce site ?</h2>
           <p>
-            Un passionné de nature et de chiens, qui passe une bonne partie de son temps libre
-            sur des sentiers. Ce site est aussi un projet personnel pour apprendre concrètement
-            la création web, et partager au passage des informations utiles à d'autres randonneurs
-            qui emmènent leur chien.
+            Je m'appelle Tom, j'ai créé Nature &amp; Chien pour
+            rassembler au même endroit ce qu'il faut savoir avant de partir randonner avec son chien.
+            C'est aussi un projet personnel qui me permet d'apprendre concrètement la création web.
           </p>
           <p>
-            Je ne suis ni vétérinaire ni éducateur canin. Chaque article est documenté à partir
-            de sources officielles (parcs nationaux, service-public.fr, recommandations vétérinaires)
-            et de lectures sérieuses sur le sujet. Quand un sujet dépasse mes compétences,
-            je l'indique clairement et renvoie vers des professionnels.
+            Mon travail ici : aller chercher l'information à la source, la recouper, puis la rendre
+            claire et directement utile. Sans jargon, et sans conseil approximatif.
           </p>
 
-          <h2>Comment les articles sont-ils sélectionnés ?</h2>
+          <h2>Comment les articles sont préparés</h2>
           <p>
-            Je publie sur trois grands axes :
+            Chaque sujet part des questions que se posent réellement les randonneurs avec leur chien.
+            Pour y répondre, je m'impose quelques règles :
           </p>
           <ul>
             <li>
-              <strong>Avant de partir</strong> : tout ce qu'il faut savoir pour préparer une sortie :
-              législation, condition physique, profils de races, distances adaptées.
+              <strong>Des sources de référence.</strong> Textes officiels (Légifrance, service-public.fr,
+              parcs nationaux), publications vétérinaires, écoles vétérinaires françaises, ANSES.
+              Les sources françaises passent en priorité.
             </li>
             <li>
-              <strong>Santé &amp; bien-être</strong> : hydratation, coussinets, gestion de la chaleur,
-              signes de fatigue, premiers secours sur le terrain.
+              <strong>Des informations recoupées.</strong> Un fait s'appuie sur une source officielle
+              ou sur plusieurs sources indépendantes qui disent la même chose. Un avis isolé ne suffit jamais.
             </li>
             <li>
-              <strong>Équipement</strong> : harnais, gourdes, gamelles, accessoires, des comparatifs
-              honnêtes pour choisir le matériel vraiment utile.
+              <strong>Le bon niveau de certitude.</strong> Ce qui est établi est présenté comme un fait.
+              Ce qui relève de l'expérience partagée par les vétérinaires ou les pratiquants est présenté comme tel.
+            </li>
+            <li>
+              <strong>Des articles tenus à jour.</strong> Quand une règle change ou qu'une information
+              plus précise apparaît, l'article est corrigé et sa date de modification est indiquée en haut de page.
             </li>
           </ul>
           <p>
-            La fréquence de publication est volontairement modérée : mieux vaut un article soigné
-            par semaine qu'une avalanche de contenus superficiels.
+            Vous trouverez dans les articles des liens vers ces sources, pour vérifier par vous-même.
+          </p>
+          <p>
+            Les articles santé vous aident à comprendre, à prévenir et à repérer les signaux d'alerte.
+            Ils ne remplacent pas l'avis de votre vétérinaire : au moindre doute, c'est lui qu'il faut consulter.
           </p>
 
-          <h2>Et les liens affiliés ?</h2>
+          <h2>Comment les produits sont choisis</h2>
           <p>
-            Certains articles contiennent des liens affiliés, principalement via Amazon.
-            Concrètement : si vous cliquez sur un lien et achetez un produit, je perçois
-            une petite commission, sans que ça vous coûte quoi que ce soit de plus.
+            Un comparatif commence par l'usage : ce qu'un harnais, une gourde ou un manteau doit apporter
+            sur un sentier, et les erreurs d'achat les plus fréquentes. Les produits sont ensuite sélectionnés
+            à partir des fiches techniques des fabricants, de tests indépendants et des retours d'utilisateurs
+            qui concordent.
           </p>
           <p>
-            C'est une façon de financer le temps passé à rédiger et à maintenir le site.
-            Ça n'influence pas les recommandations : je ne parle que de ce qui me semble
-            réellement utile sur le terrain. Les articles concernés sont signalés.
+            Chaque fiche indique pour qui le produit est fait, et ses limites, écrites franchement.
+            Les arguments marketing invérifiables ne sont pas repris.
+          </p>
+          <p>
+            Certains liens sont affiliés (Amazon, Hardloop) : un achat me rapporte une petite commission,
+            sans surcoût pour vous, et c'est ce qui finance le site. Les articles concernés le signalent,
+            et tout est détaillé dans les <a href="/mentions-legales/#affiliation">mentions légales</a>.
           </p>
 
-          <h2>Contact</h2>
+          <h2>Une erreur, une question ?</h2>
           <p>
-            Une question, une suggestion, une erreur à signaler ?
+            Une information vous semble inexacte ou dépassée ? Une question, une suggestion ?
             Écrivez-moi à <a href="mailto:contact@nature-et-chien.fr">contact@nature-et-chien.fr</a>.
-            Je réponds personnellement à tous les messages, dans la mesure du possible.
+            Les erreurs signalées sont vérifiées et corrigées, et je réponds personnellement
+            aux messages, dans la mesure du possible.
           </p>
 
         </div>
@@ -102,32 +117,20 @@ import BaseLayout from "../layouts/BaseLayout.astro";
             <h2>Ce en quoi je crois</h2>
             <ul class="values-list">
               <li>
-                <span class="value-icon">✅</span>
-                <div>
-                  <strong>Fiabilité avant tout</strong>
-                  <p>Sources officielles, vérification des informations, liens vers les textes réglementaires.</p>
-                </div>
+                <strong>Fiabilité avant tout</strong>
+                <p>Sources officielles, informations recoupées, liens vers les textes de référence.</p>
               </li>
               <li>
-                <span class="value-icon">🐕</span>
-                <div>
-                  <strong>Le chien d'abord</strong>
-                  <p>Ses besoins, sa santé et son bien-être passent avant la performance de la sortie.</p>
-                </div>
+                <strong>Le chien d'abord</strong>
+                <p>Ses besoins, sa santé et son bien-être passent avant la performance de la sortie.</p>
               </li>
               <li>
-                <span class="value-icon">🌿</span>
-                <div>
-                  <strong>Respect de la nature</strong>
-                  <p>Randonner avec un chien implique de respecter les règles des espaces naturels.</p>
-                </div>
+                <strong>Respect de la nature</strong>
+                <p>Randonner avec un chien implique de respecter les règles des espaces naturels.</p>
               </li>
               <li>
-                <span class="value-icon">🔍</span>
-                <div>
-                  <strong>Transparence</strong>
-                  <p>Les liens affiliés sont toujours signalés. Mon avis reste indépendant.</p>
-                </div>
+                <strong>Transparence</strong>
+                <p>Les liens affiliés sont signalés, les limites des produits aussi.</p>
               </li>
             </ul>
           </div>
@@ -135,18 +138,9 @@ import BaseLayout from "../layouts/BaseLayout.astro";
           <div class="explore-card">
             <h2>Commencer à explorer</h2>
             <nav class="explore-links">
-              <a href="/avant-de-partir/" class="explore-link">
-                <span>🗺️</span>
-                <span>Avant de partir</span>
-              </a>
-              <a href="/sante-bien-etre/" class="explore-link">
-                <span>❤️</span>
-                <span>Santé &amp; bien-être</span>
-              </a>
-              <a href="/equipement/" class="explore-link">
-                <span>🎒</span>
-                <span>Équipement</span>
-              </a>
+              <a href="/avant-de-partir/" class="explore-link">Avant de partir</a>
+              <a href="/sante-bien-etre/" class="explore-link">Santé &amp; bien-être</a>
+              <a href="/equipement/" class="explore-link">Équipement</a>
             </nav>
           </div>
         </aside>
@@ -167,10 +161,10 @@ import BaseLayout from "../layouts/BaseLayout.astro";
   text-align: center;
 }
 .about-hero-inner { max-width: 640px; }
-.about-avatar {
-  font-size: 3rem;
-  margin-bottom: 0.75rem;
-  display: block;
+.about-logo {
+  height: 88px;
+  width: auto;
+  margin: 0 auto 1rem;
 }
 .about-hero h1 {
   font-family: var(--font-serif);
@@ -248,7 +242,6 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 
 .values-card h2, .explore-card h2 {
   font-family: var(--font-serif);
-  font-size: 1rem;
   font-weight: 700;
   color: var(--color-forest);
   margin: 0 0 1.1rem;
@@ -264,18 +257,6 @@ import BaseLayout from "../layouts/BaseLayout.astro";
   display: flex;
   flex-direction: column;
   gap: 1rem;
-}
-
-.values-list li {
-  display: flex;
-  gap: 0.75rem;
-  align-items: flex-start;
-}
-
-.value-icon {
-  font-size: 1.2rem;
-  flex-shrink: 0;
-  margin-top: 0.1rem;
 }
 
 .values-list strong {
@@ -301,9 +282,7 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 }
 
 .explore-link {
-  display: flex;
-  align-items: center;
-  gap: 0.6rem;
+  display: block;
   padding: 0.6rem 0.75rem;
   background: white;
   border: 1px solid var(--color-forest-pale);
@@ -312,14 +291,12 @@ import BaseLayout from "../layouts/BaseLayout.astro";
   text-decoration: none;
   font-size: 0.92rem;
   font-weight: 500;
-  transition: all 0.15s;
+  transition: border-color 0.15s, color 0.15s;
 }
 .explore-link:hover {
   border-color: var(--color-forest-light);
   color: var(--color-forest);
-  background: white;
   text-decoration: none;
-  transform: translateX(2px);
 }
 
 /* Responsive */
