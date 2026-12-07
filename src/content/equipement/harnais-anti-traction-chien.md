@@ -37,13 +37,13 @@ Cette efficacité mécanique a une limite claire. Le harnais rend la traction mo
 
 Un bon harnais anti-traction reste avant tout un bon harnais. La qualité des matériaux, l'ajustement et le confort au poitrail comptent autant que la présence d'un anneau frontal. Pas besoin de produit dédié à part : la plupart des harnais en Y de randonnée vendus aujourd'hui intègrent déjà cette option, en plus de l'attache dorsale classique.
 
-Notre comparatif regroupe justement des harnais en Y de qualité, tous adaptés à l'usage anti-traction. Si vous êtes intéressé, cliquez ci-dessous.
+Notre comparatif regroupe des harnais en Y de qualité, dont trois sur quatre ont un anneau frontal pour l'usage anti-traction.
 
 <a href="/equipement/meilleur-harnais-randonnee-chien/" class="inline-cta-card inline-cta-card--wide">
   <img src="/images/equipement/harnais-polyvalent/cover.webp" alt="Comparatif des meilleurs harnais de randonnée pour chien" loading="lazy">
   <div class="inline-cta-text">
     <div class="inline-cta-title">Meilleur harnais de randonnée pour chien : comparatif</div>
-    <div class="inline-cta-desc">Ruffwear Front Range, Hi &amp; Light, I-Dog Confort Trek, TrueLove : plusieurs modèles à double attache, adaptés aussi bien à l'usage anti-traction qu'à la randonnée classique.</div>
+    <div class="inline-cta-desc">TrueLove, Ruffwear Hi &amp; Light, I-Dog Confort Trek : trois modèles à double attache, adaptés aussi bien à l'usage anti-traction qu'à la randonnée classique.</div>
     <span class="inline-cta-btn">Consulter le comparatif →</span>
   </div>
 </a>

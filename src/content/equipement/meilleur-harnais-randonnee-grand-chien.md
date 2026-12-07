@@ -178,7 +178,7 @@ Trois problèmes reviennent régulièrement avec un harnais standard sur les gab
     </div>
     <div class="prc__info">
       <div class="prc__price"><span class="prc__price-val">≈ 45 €</span><span class="prc__tag">Randonnée régulière</span></div>
-      <p class="prc__desc">Un harnais de randonnée au devant en V, que la marque décrit comme laissant les épaules libres. Le plastron rembourré, doublé de maille respirante, réduit selon la marque la pression sur le cou. Extérieur en tissu ripstop, attaches en aluminium qui ne rouillent pas, bordure réfléchissante. Anneau en D devant et derrière : l'attache frontale permet un usage anti-traction. Poignée arrière pour aider ou soulever le chien en terrain accidenté. Quatre points de réglage selon la marque, 340 g en taille XL.</p>
+      <p class="prc__desc">Un harnais de randonnée au devant en V qui laisse les épaules libres. Plastron large et rembourré, doublé de maille respirante, extérieur en tissu ripstop, attaches en aluminium qui ne rouillent pas, bordure réfléchissante. Anneau en D devant et derrière : l'attache frontale permet un usage anti-traction. Poignée arrière pour aider ou soulever le chien en terrain accidenté. Quatre points de réglage, 340 g en taille XL.</p>
     </div>
   </div>
   <div class="prc__pros-cons">
