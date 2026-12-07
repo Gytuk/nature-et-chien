@@ -38,7 +38,7 @@ Règle fondamentale : **partir du besoin, pas du catalogue.** Jamais chercher ce
 
 Chaque donnée de `produits.md` porte un tag :
 - **[Retailer]** : sur la page du lien affilié (Hardloop ou Amazon). Utilisable telle quelle.
-- **[Fabricant]** : fiche ou visuel du fabricant. Utilisable avec « selon le fabricant » ou « annoncé par la marque ».
+- **[Fabricant]** : fiche ou visuel du fabricant. Un fait de conception (matière, forme, réglages, poids) s'écrit directement, sans « selon la marque » ni « selon le fabricant » : pour Tom, la formule laisse croire qu'on doute du produit (2026-12-07). Seule une promesse de sécurité ou de santé garde une attribution, en nommant la marque (« Musher's Secret la présente comme adaptée en cas de léchage »). Une promesse d'effet invérifiable (« réduit la pression sur le cou ») est omise.
 - **[Test]** : observation d'un test indépendant. Reformulée en constat d'usage (« en usage réel, … »), sans citer la source.
 - **[Tiers]** : revendeur non affilié. Ne pas publier.
 
@@ -64,7 +64,7 @@ Rupture de stock : mentionnée factuellement, jamais présentée comme un défau
 ## 4. Contenu des cartes et fiches
 
 **Carte `cmp-card`**
-- Badge : la qualité propre du produit (« Petit budget », « Harnais intégré », « Grand froid »), jamais un classement. Une couleur différente par carte : défaut vert forêt, `--amber`, `--blue`, `--violet`. Le choix mis en avant prend `cmp-card--featured` et un badge « ★ … ».
+- Badge : la qualité propre du produit (« Petit budget », « Harnais intégré », « Grand froid »), jamais un classement. Jamais une qualité que d'autres produits du comparatif ont aussi : le lecteur comprendrait que les autres ne l'ont pas (refusés par Tom le 2026-12-07 : « Réglable » alors que tous les harnais le sont, « Meilleur qualité-prix » sur un produit qui n'est pas le moins cher). Sans qualité exclusive, nommer l'usage (« Choix randonnée », « Choix rando sportive »). Une couleur différente par carte : défaut vert forêt, `--amber`, `--blue`, `--violet`. Le choix mis en avant prend `cmp-card--featured` et un badge « ★ … ».
 - Pitch : une phrase complète, courte et concrète, différente pour chaque produit. Pas de phrase tronquée.
 - Specs : 2 à 3 maximum, parallèles d'une carte à l'autre (mêmes libellés).
 - 4 produits : ajouter `cmp-grid--2`.
