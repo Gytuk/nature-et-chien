@@ -26,7 +26,6 @@ const pillars = [
   {
     title: "Avant de partir",
     href: "/avant-de-partir/",
-    icon: "🗺️",
     desc: "Législation, distances, première randonnée, bonnes pratiques avant chaque sortie.",
     img: "/images/accueil/card-avant-depart.jpg",
     alt: "Chien en balade dans la nature — préparer sa randonnée",
@@ -35,7 +34,6 @@ const pillars = [
   {
     title: "Santé & bien-être",
     href: "/sante-bien-etre/",
-    icon: "🐾",
     desc: "Hydratation, coussinets, fatigue, chaleur : prenez soin de votre compagnon.",
     img: "/images/accueil/card-sante.jpg",
     alt: "Chien en pleine nature — santé et bien-être en randonnée",
@@ -44,7 +42,6 @@ const pillars = [
   {
     title: "Équipement",
     href: "/equipement/",
-    icon: "🎒",
     desc: "Harnais, gourdes, accessoires : nos guides et comparatifs pour bien choisir.",
     img: "/images/accueil/card-equipement.jpg",
     alt: "Chien équipé pour la randonnée — harnais et accessoires",
@@ -104,7 +101,6 @@ const pillars = [
             <div class="pillar-img-wrap">
               <img src={p.img} alt={p.alt} class="pillar-img" loading="lazy" />
               <div class="pillar-img-overlay"></div>
-              <span class="pillar-icon-badge">{p.icon}</span>
             </div>
             <div class="pillar-body">
               <h3 class="pillar-name">{p.title}</h3>
@@ -310,10 +306,6 @@ const pillars = [
 .pillar-img-overlay {
   position: absolute; inset: 0;
   background: linear-gradient(to top, rgba(0,0,0,.35) 0%, transparent 60%);
-}
-.pillar-icon-badge {
-  position: absolute; bottom: 0.75rem; left: 0.9rem;
-  font-size: 1.5rem;
 }
 
 .pillar-body { padding: 1.25rem; display: flex; flex-direction: column; gap: 0.5rem; flex: 1; }

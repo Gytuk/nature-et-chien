@@ -215,11 +215,11 @@ a:hover { text-decoration-color: currentColor; }
 .pillar-hero-content {
   position: relative;
   z-index: 1;
-  padding: 2.5rem 1.25rem 3rem;
+  /* Même hauteur qu'avec l'ancien emoji (cadrage photo identique), texte centré verticalement */
+  padding: 5.125rem 1.25rem;
   text-align: center;
   width: 100%;
 }
-.pillar-icon { font-size: 2.5rem; margin-bottom: 0.5rem; }
 .pillar-title {
   font-family: var(--font-serif);
   font-size: clamp(1.8rem, 4vw, 2.5rem);

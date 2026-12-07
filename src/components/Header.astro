@@ -28,21 +28,15 @@ const isHome = currentPath === "/";
 
     <!-- Logo cliquable → accueil -->
     <a href="/" class="logo" aria-label="Nature & Chien — retour à l'accueil">
-      <!-- On essaie d'abord le PNG transparent, fallback sur texte -->
+      <!-- Dessin du logo (image) + nom du site en vrai texte, sur une ligne -->
       <img
-        src="/logo-transparent.png"
-        alt="Nature & Chien"
+        src="/logo-dessin.webp"
+        alt=""
         class="logo-img"
-        width="160"
-        height="60"
-        onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+        width="92"
+        height="64"
       />
-      <span class="logo-fallback">
-        <span class="logo-icon" aria-hidden="true">🐾</span>
-        <span class="logo-text">
-          <span class="logo-main">Nature</span><span class="logo-amp"> &amp; </span><span class="logo-main">Chien</span>
-        </span>
-      </span>
+      <span class="logo-text">Nature &amp; Chien</span>
     </a>
 
     <!-- Nav desktop -->
@@ -134,20 +128,18 @@ const isHome = currentPath === "/";
 .logo-img {
   height: 64px;
   width: auto;
-  object-fit: contain;
   display: block;
-  mix-blend-mode: multiply;
 }
 
-.logo-fallback {
-  display: none;
-  align-items: center;
-  gap: 0.5rem;
+.logo-text {
+  margin-left: 0.7rem;
   font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: 1.6rem;
+  line-height: 1;
+  color: #54442a; /* brun relevé sur le texte du logo d'origine */
+  white-space: nowrap;
 }
-.logo-icon { font-size: 1.6rem; }
-.logo-main { color: var(--color-forest); font-weight: 700; font-size: 1.2rem; }
-.logo-amp  { color: var(--color-earth);  font-weight: 400; font-size: 1.1rem; }
 
 /* ── Nav ── */
 .nav-list {
@@ -164,9 +156,9 @@ const isHome = currentPath === "/";
   gap: 0.3rem;
   padding: 0.5rem 0.95rem;
   border-radius: var(--radius-sm);
-  font-size: 0.93rem;
+  font-size: 1rem;
   font-weight: 500;
-  color: var(--color-text-soft);
+  color: var(--color-text);
   text-decoration: none;
   transition: color 0.15s, background 0.15s;
 }
@@ -281,8 +273,14 @@ const isHome = currentPath === "/";
 }
 .mobile-menu.open { display: block; }
 
-@media (max-width: 750px) {
+/* 960px : en dessous, le logo et le menu complet ne tiennent plus côte à côte */
+@media (max-width: 960px) {
   .nav-list      { display: none; }
   .mobile-toggle { display: block; }
+}
+
+@media (max-width: 480px) {
+  .logo-img  { height: 50px; }
+  .logo-text { font-size: 1.22rem; margin-left: 0.5rem; }
 }
 </style>
